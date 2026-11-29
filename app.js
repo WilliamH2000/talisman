@@ -210,7 +210,10 @@
     // frame the city centre; day-trip places (e.g. Louisiana) don't zoom the whole city out
     const ctr = state.cities.get(state.slug)?.center;
     if (ctr && list.length > 3) {
-      const core = list.filter(p => haversine(ctr, [p.lat, p.lng]) < 9000);
+      // frame the closest ~75% of places (between 2.5 and 9 km), so dense centres fill the screen
+      const ds = list.map(p => haversine(ctr, [p.lat, p.lng])).sort((a, b) => a - b);
+      const r = Math.min(9000, Math.max(2500, ds[Math.floor(ds.length * 0.75)]));
+      const core = list.filter(p => haversine(ctr, [p.lat, p.lng]) <= r);
       if (core.length >= Math.min(3, list.length)) list = core;
     }
     if (NOMAP) return;

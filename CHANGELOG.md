@@ -5,6 +5,7 @@
 - **Motion:** opening screen settles in a staggered sequence; city lists cascade in; place pages slide in from the right and the list slides back; the city name crossfades when it changes.
 - **Photos:** soft shimmer while loading, then a slow drift-in; list thumbnails fade in.
 - **Micro-interactions:** springy sheet snapping, press states on buttons, chips and tabs, a pop on Save/Been (plus a tiny vibration on Android); saving no longer re-flies the map.
+- City overviews frame the closest ~75% of places, so dense centres fill the screen.
 - All motion is switched off for people who set "reduce motion". Stress suite 14/14.
 
 ## 0.6 — 29 Nov 2026

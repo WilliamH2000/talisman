@@ -231,7 +231,13 @@
    "lat": 48.86212,
    "lng": 2.33823,
    "note": "Nouvel has hollowed out an 1855 grand hotel opposite the Louvre and filled it with moving platforms. The building rearranges itself for each show.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Fondation%20Cartier%2C%202%20Place%20du%20Palais-Royal%2C%20Paris"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Fondation%20Cartier%2C%202%20Place%20du%20Palais-Royal%2C%20Paris",
+   "photo": {
+    "file": "Bâtiment_2_Place_Palais_Royal_-_Paris_I_(FR75)_-_2025-09-03_-_1.jpg",
+    "by": "Chabe01",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:B%C3%A2timent_2_Place_Palais_Royal_-_Paris_I_%28FR75%29_-_2025-09-03_-_1.jpg"
+   }
   },
   {
    "id": "nissim-de-camondo",
@@ -242,7 +248,13 @@
    "lat": 48.87917,
    "lng": 2.31235,
    "note": "A banker's mansion furnished with 18th-century French decorative art and left as a memorial to his son. Look at the kitchens below stairs too.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20Nissim%20de%20Camondo%2C%2063%20Rue%20de%20Monceau%2C%20Paris"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20Nissim%20de%20Camondo%2C%2063%20Rue%20de%20Monceau%2C%20Paris",
+   "photo": {
+    "file": "2023-06-07_Musée_Nissim-de-Camondo_37.jpg",
+    "by": "Thomas1313",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023-06-07_Mus%C3%A9e_Nissim-de-Camondo_37.jpg"
+   }
   },
   {
    "id": "jacquemart-andre",
@@ -253,7 +265,13 @@
    "lat": 48.87545,
    "lng": 2.31054,
    "note": "A collector couple's townhouse with a winter garden, a double spiral stair and Italian Renaissance pictures. Its café sits under a Tiepolo ceiling.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20Jacquemart-Andr%C3%A9%2C%20158%20Boulevard%20Haussmann%2C%20Paris"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20Jacquemart-Andr%C3%A9%2C%20158%20Boulevard%20Haussmann%2C%20Paris",
+   "photo": {
+    "file": "Musée_Jacquemart_André_2007_-_Recoura.jpg",
+    "by": "Christophe Recoura",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Jacquemart_Andr%C3%A9_2007_-_Recoura.jpg"
+   }
   },
   {
    "id": "vie-romantique",
@@ -264,7 +282,13 @@
    "lat": 48.88135,
    "lng": 2.33352,
    "note": "A painter's house at the end of a cobbled lane, with George Sand's keepsakes and a greenhouse tea room in the garden.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20de%20la%20Vie%20romantique%2C%2016%20Rue%20Chaptal%2C%20Paris"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20de%20la%20Vie%20romantique%2C%2016%20Rue%20Chaptal%2C%20Paris",
+   "photo": {
+    "file": "Musee_Vie_romantique.jpg",
+    "by": "Myrabella",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Musee_Vie_romantique.jpg"
+   }
   },
   {
    "id": "zadkine",
@@ -275,7 +299,13 @@
    "lat": 48.8428,
    "lng": 2.3338,
    "note": "A sculptor's studio and garden hidden behind a gate near the Luxembourg. Wood and stone figures among the ivy.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20Zadkine%2C%20100%20bis%20Rue%20d%27Assas%2C%20Paris"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20Zadkine%2C%20100%20bis%20Rue%20d%27Assas%2C%20Paris",
+   "photo": {
+    "file": "Musée_Zadkine.jpg",
+    "by": "Serein",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Zadkine.jpg"
+   }
   },
   {
    "id": "palais-royal",
@@ -286,7 +316,13 @@
    "lat": 48.86491,
    "lng": 2.33776,
    "note": "Lime trees in clipped ranks inside a palace courtyard, with Buren's striped columns at the south end. Arcades of old shops all around.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Jardin%20du%20Palais-Royal%2C%20Place%20Colette%2C%20Paris"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Jardin%20du%20Palais-Royal%2C%20Place%20Colette%2C%20Paris",
+   "photo": {
+    "file": "Conseil_d'Etat_Paris_WA.jpg",
+    "by": "Marie-Lan Nguyen",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Conseil_d%27Etat_Paris_WA.jpg"
+   }
   },
   {
    "id": "galerie-vivienne",
@@ -297,7 +333,13 @@
    "lat": 48.86673,
    "lng": 2.33976,
    "note": "An 1820s covered passage with a mosaic floor and a glass roof. Booksellers, a wine shop and a tea room.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Galerie%20Vivienne%2C%205%20Rue%20de%20la%20Banque%2C%20Paris"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Galerie%20Vivienne%2C%205%20Rue%20de%20la%20Banque%2C%20Paris",
+   "photo": {
+    "file": "GalerieVivienne1.jpg",
+    "by": "David Pendery",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:GalerieVivienne1.jpg"
+   }
   },
   {
    "id": "bnf-richelieu",
@@ -319,7 +361,13 @@
    "lat": 48.85539,
    "lng": 2.34499,
    "note": "A Gothic reliquary turned inside out: walls almost entirely of stained glass. Go on a bright morning, with a timed ticket.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Sainte-Chapelle%2C%2010%20Boulevard%20du%20Palais%2C%20Paris"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sainte-Chapelle%2C%2010%20Boulevard%20du%20Palais%2C%20Paris",
+   "photo": {
+    "file": "Sainte_Chapelle_-_Upper_level_1.jpg",
+    "by": "Didier B (Sam67fr)",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Sainte_Chapelle_-_Upper_level_1.jpg"
+   }
   },
   {
    "id": "musee-picasso",
@@ -330,7 +378,13 @@
    "lat": 48.85987,
    "lng": 2.36212,
    "note": "Picasso's own collection in a 17th-century hôtel particulier, its grand stone stair the first work you see.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20Picasso%2C%205%20Rue%20de%20Thorigny%2C%20Paris"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20Picasso%2C%205%20Rue%20de%20Thorigny%2C%20Paris",
+   "photo": {
+    "file": "Hôtel_Salé.JPG",
+    "by": "LPLT",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Sal%C3%A9.JPG"
+   }
   },
   {
    "id": "arts-et-metiers",
@@ -341,7 +395,13 @@
    "lat": 48.8661,
    "lng": 2.35541,
    "note": "Machines, instruments and early aeroplanes inside a medieval priory church, with Foucault's pendulum swinging in the nave.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20des%20Arts%20et%20M%C3%A9tiers%2C%2060%20Rue%20R%C3%A9aumur%2C%20Paris"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20des%20Arts%20et%20M%C3%A9tiers%2C%2060%20Rue%20R%C3%A9aumur%2C%20Paris",
+   "photo": {
+    "file": "Parvis_musee_des_arts_et_metiers.jpg",
+    "by": "JC. Wetzel / Cnam",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Parvis_musee_des_arts_et_metiers.jpg"
+   }
   },
   {
    "id": "philharmonie",
@@ -352,7 +412,13 @@
    "lat": 48.89192,
    "lng": 2.39414,
    "note": "Nouvel's shard-clad hill of a concert hall at the edge of La Villette. Inside, balconies float like clouds.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Philharmonie%20de%20Paris%2C%20221%20Avenue%20Jean-Jaur%C3%A8s%2C%20Paris"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Philharmonie%20de%20Paris%2C%20221%20Avenue%20Jean-Jaur%C3%A8s%2C%20Paris",
+   "photo": {
+    "file": "Philharmonie_de_Paris.jpg",
+    "by": "Léna",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Philharmonie_de_Paris.jpg"
+   }
   },
   {
    "id": "la-villette",
@@ -363,7 +429,13 @@
    "lat": 48.89489,
    "lng": 2.38844,
    "note": "Tschumi's red follies on a grid, a deconstructivist park with gardens hidden between them. Bring a bike.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Parc%20de%20la%20Villette%2C%20211%20Avenue%20Jean-Jaur%C3%A8s%2C%20Paris"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Parc%20de%20la%20Villette%2C%20211%20Avenue%20Jean-Jaur%C3%A8s%2C%20Paris",
+   "photo": {
+    "file": "Zénith_@_Chemin_du_Belvédère_@_Philharmonie_de_Paris_@_La_Villette_@_Paris_(33892816366).jpg",
+    "by": "Guilhem Vellut",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Z%C3%A9nith_%40_Chemin_du_Belv%C3%A9d%C3%A8re_%40_Philharmonie_de_Paris_%40_La_Villette_%40_Paris_%2833892816366%29.jpg"
+   }
   },
   {
    "id": "lafayette-anticipations",
@@ -374,7 +446,13 @@
    "lat": 48.85901,
    "lng": 2.35479,
    "note": "OMA's steel tower of moving floors inside an old Marais warehouse. Free, with a good café on the ground floor.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Lafayette%20Anticipations%2C%209%20Rue%20du%20Pl%C3%A2tre%2C%20Paris"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Lafayette%20Anticipations%2C%209%20Rue%20du%20Pl%C3%A2tre%2C%20Paris",
+   "photo": {
+    "file": "Façade_Fondation_Lafayette_Anticipations,_9_rue_du_Plâtre_75004.jpg",
+    "by": "PhilouSunshine",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_Fondation_Lafayette_Anticipations%2C_9_rue_du_Pl%C3%A2tre_75004.jpg"
+   }
   },
   {
    "id": "hotel-de-la-marine",
@@ -385,7 +463,13 @@
    "lat": 48.86694,
    "lng": 2.3235,
    "note": "The navy's 18th-century headquarters, restored to gilded state rooms. The loggia over Place de la Concorde is the reward.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=H%C3%B4tel%20de%20la%20Marine%2C%202%20Place%20de%20la%20Concorde%2C%20Paris"
+   "maps": "https://www.google.com/maps/search/?api=1&query=H%C3%B4tel%20de%20la%20Marine%2C%202%20Place%20de%20la%20Concorde%2C%20Paris",
+   "photo": {
+    "file": "Hôtel_de_la_Marine.jpg",
+    "by": "Mo",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_la_Marine.jpg"
+   }
   },
   {
    "id": "musee-ysl",
@@ -396,7 +480,13 @@
    "lat": 48.86559,
    "lng": 2.29932,
    "note": "The couture house where Saint Laurent worked for 30 years. His studio is kept as he left it, mood boards and all.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20Yves%20Saint%20Laurent%2C%205%20Avenue%20Marceau%2C%20Paris"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20Yves%20Saint%20Laurent%2C%205%20Avenue%20Marceau%2C%20Paris",
+   "photo": {
+    "file": "Fondation_Pierre_Bergé_–_Yves_Saint_Laurent,_5_avenue_Marceau,_Paris_16e.jpg",
+    "by": "Celette",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fondation_Pierre_Berg%C3%A9_%E2%80%93_Yves_Saint_Laurent%2C_5_avenue_Marceau%2C_Paris_16e.jpg"
+   }
   },
   {
    "id": "grande-mosquee",
@@ -407,7 +497,13 @@
    "lat": 48.84207,
    "lng": 2.3551,
    "note": "Mint tea and pastries in a tiled courtyard under fig trees. The garden and patios behind are worth a quiet walk.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Grande%20Mosqu%C3%A9e%20de%20Paris%2C%202%20bis%20Place%20du%20Puits-de-l%27Ermite%2C%20Paris"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Grande%20Mosqu%C3%A9e%20de%20Paris%2C%202%20bis%20Place%20du%20Puits-de-l%27Ermite%2C%20Paris",
+   "photo": {
+    "file": "Grande_Mosquée_de_Paris.JPG",
+    "by": "LPLT",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grande_Mosqu%C3%A9e_de_Paris.JPG"
+   }
   },
   {
    "id": "deyrolle",
@@ -418,7 +514,13 @@
    "lat": 48.85648,
    "lng": 2.32639,
    "note": "A cabinet of curiosities since 1831: taxidermy, insects and school wall charts in wood-panelled rooms. Climb the stair at the back.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Deyrolle%2C%2046%20Rue%20du%20Bac%2C%20Paris"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Deyrolle%2C%2046%20Rue%20du%20Bac%2C%20Paris",
+   "photo": {
+    "file": "Deyrolle,_46_Rue_du_Bac,_75007_Paris_2013.jpg",
+    "by": "flightlog",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Deyrolle%2C_46_Rue_du_Bac%2C_75007_Paris_2013.jpg"
+   }
   },
   {
    "id": "galignani",
@@ -429,7 +531,13 @@
    "lat": 48.86502,
    "lng": 2.32855,
    "note": "Said to be the first English bookshop on the Continent, under the Rivoli arcades. Oak shelves, art books and quiet.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Galignani%2C%20224%20Rue%20de%20Rivoli%2C%20Paris"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Galignani%2C%20224%20Rue%20de%20Rivoli%2C%20Paris",
+   "photo": {
+    "file": "Galignani_001.jpg",
+    "by": "Librairie Galignani",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Galignani_001.jpg"
+   }
   },
   {
    "id": "merci",
@@ -451,7 +559,13 @@
    "lat": 48.86797,
    "lng": 2.32884,
    "note": "A tiny wood-panelled bar inside the Ritz, with photographs and fishing rods. Some of the best cocktails in the city.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Bar%20Hemingway%2C%2015%20Place%20Vend%C3%B4me%2C%20Paris"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Bar%20Hemingway%2C%2015%20Place%20Vend%C3%B4me%2C%20Paris",
+   "photo": {
+    "file": "Hôtel_Ritz.jpg",
+    "by": "Arthur Weidmann",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ritz.jpg"
+   }
   }
  ],
  "slug": "paris",

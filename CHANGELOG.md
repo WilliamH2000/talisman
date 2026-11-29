@@ -1,5 +1,18 @@
 # Talisman changelog
 
+## 1.0 beta — 29 Nov 2026
+**Photography first**
+- 142 more places now have openly licensed Wikimedia Commons photographs (218 of 313 in total). Every match was checked by location, and about 45 wrong-subject results (neighbouring buildings, streets, maps, unrelated paintings) were rejected by hand.
+- Hand-drawn sketches now appear only for the 95 places with no usable licensed photo.
+
+**High-production interface**
+- Opening screen: a full-screen, slowly crossfading photograph of each city behind the wordmark, with a white call to action.
+- Place view: opens full-screen over the map with a large hero photograph, the title set over the image, a frosted mini header that appears as you scroll, a facts panel, and the round action row.
+- Each city opens with a "Highlights" rail of large photo cards; list rows use larger imagery.
+- Status bar now sits over the imagery on iPhone (translucent).
+
+Stress suite: 15/15 (new test: highlights rail and full-screen place view open, scroll and close).
+
 ## 0.9 — 29 Nov 2026
 - **Hand-drawn sketches** for places without a photo: 15 faint pencil drawings (church, tower, colonnade, palazzo, arcade, tree, cemetery, viewpoint, book, cup, place setting, glass, awning, bed, frame), each doubled and given a slight hand-made wobble with an SVG displacement filter.
 - Each place gets the sketch that represents it, chosen from its name (e.g. churches, towers, gardens, markets, viewpoints) and falling back to its category.

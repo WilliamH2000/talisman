@@ -173,7 +173,13 @@
    "lat": 55.96935,
    "lng": 12.54316,
    "note": "Modern art in low glass corridors winding through a sculpture park to the sea. Worth the 35-minute train.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Louisiana%20Museum%20of%20Modern%20Art%2C%20Gammel%20Strandvej%2013%2C%20Humleb%C3%A6k%2C%20Copenhagen"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Louisiana%20Museum%20of%20Modern%20Art%2C%20Gammel%20Strandvej%2013%2C%20Humleb%C3%A6k%2C%20Copenhagen",
+   "photo": {
+    "file": "Outside_Louisiana_Museum_of_Modern_Art.jpg",
+    "by": "Lars Plougmann",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Outside_Louisiana_Museum_of_Modern_Art.jpg"
+   }
   },
   {
    "id": "glyptotek",
@@ -184,7 +190,13 @@
    "lat": 55.67253,
    "lng": 12.57177,
    "note": "A brewer's museum of sculpture around a palm-filled winter garden. The rooftop terrace looks over Tivoli.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Ny%20Carlsberg%20Glyptotek%2C%20Dantes%20Plads%207%2C%20Copenhagen"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ny%20Carlsberg%20Glyptotek%2C%20Dantes%20Plads%207%2C%20Copenhagen",
+   "photo": {
+    "file": "Ny_Carlsberg_Glyptotek_winter_garden_1.jpg",
+    "by": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ny_Carlsberg_Glyptotek_winter_garden_1.jpg"
+   }
   },
   {
    "id": "smk",
@@ -195,7 +207,13 @@
    "lat": 55.68876,
    "lng": 12.57837,
    "note": "Danish golden age painting and a glass extension along the park. The sculpture street links old and new.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=SMK%20%E2%80%93%20National%20Gallery%2C%20S%C3%B8lvgade%2048%E2%80%9350%2C%20Copenhagen"
+   "maps": "https://www.google.com/maps/search/?api=1&query=SMK%20%E2%80%93%20National%20Gallery%2C%20S%C3%B8lvgade%2048%E2%80%9350%2C%20Copenhagen",
+   "photo": {
+    "file": "Statens_Museum_for_Kunst,_København.jpg",
+    "by": "Jiří Komárek",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Statens_Museum_for_Kunst%2C_K%C3%B8benhavn.jpg"
+   }
   },
   {
    "id": "thorvaldsen",
@@ -206,7 +224,13 @@
    "lat": 55.67675,
    "lng": 12.57879,
    "note": "A sculptor's museum painted in Pompeian colours, every room a different hue. One of Europe's first purpose-built museums.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Thorvaldsens%20Museum%2C%20Bertel%20Thorvaldsens%20Plads%202%2C%20Copenhagen"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Thorvaldsens%20Museum%2C%20Bertel%20Thorvaldsens%20Plads%202%2C%20Copenhagen",
+   "photo": {
+    "file": "Thoraldsens_Museum.jpg",
+    "by": "Mahlum",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Thoraldsens_Museum.jpg"
+   }
   },
   {
    "id": "copenhagen-contemporary",
@@ -228,7 +252,13 @@
    "lat": 55.67208,
    "lng": 12.57918,
    "note": "Exhibitions on architecture in BLOX, OMA's stacked glass block on the harbour. Good bookshop.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Danish%20Architecture%20Center%2C%20Bryghuspladsen%2010%2C%20Copenhagen"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Danish%20Architecture%20Center%2C%20Bryghuspladsen%2010%2C%20Copenhagen",
+   "photo": {
+    "file": "Blox_08.jpg",
+    "by": "Leif Jørgensen",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Blox_08.jpg"
+   }
   },
   {
    "id": "rundetaarn",
@@ -239,7 +269,13 @@
    "lat": 55.68136,
    "lng": 12.57579,
    "note": "A 17th-century observatory climbed by a spiral ramp, not stairs. The view over the rooftops at the top.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Rundetaarn%2C%20K%C3%B8bmagergade%2052A%2C%20Copenhagen"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Rundetaarn%2C%20K%C3%B8bmagergade%2052A%2C%20Copenhagen",
+   "photo": {
+    "file": "Rundetårn_right.jpg",
+    "by": "Wikimedia Commons",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Rundet%C3%A5rn_right.jpg"
+   }
   },
   {
    "id": "kastellet",
@@ -250,7 +286,13 @@
    "lat": 55.69138,
    "lng": 12.59374,
    "note": "A star-shaped fortress with grassy ramparts, red barracks and a windmill. A walk around the moat at dusk.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Kastellet%2C%20Gl.%20Hovedvagt%2C%20Kastellet%201%2C%20Copenhagen"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Kastellet%2C%20Gl.%20Hovedvagt%2C%20Kastellet%201%2C%20Copenhagen",
+   "photo": {
+    "file": "Kastellet_aerial.jpg",
+    "by": "CucombreLibre",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kastellet_aerial.jpg"
+   }
   },
   {
    "id": "library-garden",
@@ -272,7 +314,13 @@
    "lat": 55.68691,
    "lng": 12.57398,
    "note": "An 1874 glass palm house with a cast-iron spiral stair to the gallery. Warm in winter.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Botanical%20Garden%20Palm%20House%2C%20Gothersgade%20128%2C%20Copenhagen"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Botanical%20Garden%20Palm%20House%2C%20Gothersgade%20128%2C%20Copenhagen",
+   "photo": {
+    "file": "Palm_House,_Copenhagen_Botanical_Garden.jpg",
+    "by": "Eoghan OLionnain",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Palm_House%2C_Copenhagen_Botanical_Garden.jpg"
+   }
   },
   {
    "id": "bagsvaerd-church",
@@ -283,7 +331,13 @@
    "lat": 55.76177,
    "lng": 12.44425,
    "note": "Utzon's church: a plain shed outside, a billowing concrete cloud of a ceiling inside. A short train ride out.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Bagsv%C3%A6rd%20Church%2C%20Taxvej%2014%E2%80%9316%2C%20Bagsv%C3%A6rd%2C%20Copenhagen"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Bagsv%C3%A6rd%20Church%2C%20Taxvej%2014%E2%80%9316%2C%20Bagsv%C3%A6rd%2C%20Copenhagen",
+   "photo": {
+    "file": "Bagsværd_Kirke_2009.jpg",
+    "by": "Erik Christensen",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bagsv%C3%A6rd_Kirke_2009.jpg"
+   }
   },
   {
    "id": "ordrupgaard",
@@ -294,7 +348,13 @@
    "lat": 55.76719,
    "lng": 12.56296,
    "note": "French and Danish painting in a manor with Hadid and Snøhetta extensions, plus Finn Juhl's own house in the garden.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Ordrupgaard%2C%20Vilvordevej%20110%2C%20Charlottenlund%2C%20Copenhagen"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ordrupgaard%2C%20Vilvordevej%20110%2C%20Charlottenlund%2C%20Copenhagen",
+   "photo": {
+    "file": "Ordupgaard_Copenhagen_Zaha_Hadid_1.jpg",
+    "by": "Hede2000",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ordupgaard_Copenhagen_Zaha_Hadid_1.jpg"
+   }
   },
   {
    "id": "illums-bolighus",
@@ -371,7 +431,13 @@
    "lat": 55.68713,
    "lng": 12.56266,
    "note": "Three long lakes on the edge of the centre. Dronning Louise's Bridge is where the city sits out in the evening.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=The%20Lakes%2C%20Dronning%20Louises%20Bro%2C%20Copenhagen"
+   "maps": "https://www.google.com/maps/search/?api=1&query=The%20Lakes%2C%20Dronning%20Louises%20Bro%2C%20Copenhagen",
+   "photo": {
+    "file": "Søtorvet,_Copenhagen_-_panorama.jpg",
+    "by": "it's a foot!",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C3%B8torvet%2C_Copenhagen_-_panorama.jpg"
+   }
   },
   {
    "id": "marmorkirken",
@@ -382,7 +448,13 @@
    "lat": 55.68497,
    "lng": 12.58955,
    "note": "A great green dome at the end of the Amalienborg axis. Climb it in summer for the view over the harbour.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Marble%20Church%2C%20Frederiksgade%204%2C%20Copenhagen"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Marble%20Church%2C%20Frederiksgade%204%2C%20Copenhagen",
+   "photo": {
+    "file": "Marmor_kirken,_Köpenhamn_juli_2003.jpg",
+    "by": "Lars Mongs, Arxfoto",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marmor_kirken%2C_K%C3%B6penhamn_juli_2003.jpg"
+   }
   }
  ],
  "version": "talisman-0.4",

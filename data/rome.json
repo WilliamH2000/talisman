@@ -184,7 +184,13 @@
    "lat": 41.89862,
    "lng": 12.47683,
    "note": "The dome with an open eye, still the largest unreinforced concrete dome in the world. Come when it rains.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Pantheon%2C%20Piazza%20della%20Rotonda%2C%20Rome"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Pantheon%2C%20Piazza%20della%20Rotonda%2C%20Rome",
+   "photo": {
+    "file": "Pantheon_(Rome)_-_Right_side_and_front.jpg",
+    "by": "NikonZ7II",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pantheon_%28Rome%29_-_Right_side_and_front.jpg"
+   }
   },
   {
    "id": "villa-farnesina",
@@ -195,7 +201,13 @@
    "lat": 41.89363,
    "lng": 12.46733,
    "note": "A banker's Renaissance villa with Raphael's Galatea and painted loggias. Quiet, even at the height of summer.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Villa%20Farnesina%2C%20Via%20della%20Lungara%20230%2C%20Rome"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Villa%20Farnesina%2C%20Via%20della%20Lungara%20230%2C%20Rome",
+   "photo": {
+    "file": "La_villa_Farnesina_(Rome)_(34029492720).jpg",
+    "by": "Jean-Pierre Dalbéra",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:La_villa_Farnesina_%28Rome%29_%2834029492720%29.jpg"
+   }
   },
   {
    "id": "palazzo-altemps",
@@ -206,7 +218,13 @@
    "lat": 41.90122,
    "lng": 12.4731,
    "note": "Classical sculpture displayed in a calm Renaissance palace, among them the Ludovisi Throne. A short walk from Navona and far quieter.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Palazzo%20Altemps%2C%20Piazza%20di%20Sant%27Apollinare%2046%2C%20Rome"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Palazzo%20Altemps%2C%20Piazza%20di%20Sant%27Apollinare%2046%2C%20Rome",
+   "photo": {
+    "file": "Roma_2011_08_07_Palazzo_Altemps.jpg",
+    "by": "Blackcat",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Roma_2011_08_07_Palazzo_Altemps.jpg"
+   }
   },
   {
    "id": "galleria-borghese",
@@ -228,7 +246,13 @@
    "lat": 41.91823,
    "lng": 12.4781,
    "note": "A papal villa with a sunken nymphaeum, holding the Etruscan collection. Don't miss the Sarcophagus of the Spouses.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Villa%20Giulia%2C%20Piazzale%20di%20Villa%20Giulia%209%2C%20Rome"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Villa%20Giulia%2C%20Piazzale%20di%20Villa%20Giulia%209%2C%20Rome",
+   "photo": {
+    "file": "Villa_Giulia_(Roma)_2.jpg",
+    "by": "Mongolo1984",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Villa_Giulia_%28Roma%29_2.jpg"
+   }
   },
   {
    "id": "sant-ivo",
@@ -239,7 +263,13 @@
    "lat": 41.89819,
    "lng": 12.47488,
    "note": "Borromini's star-plan church with a spiralling lantern. Usually open only on Sunday mornings.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Sant%27Ivo%20alla%20Sapienza%2C%20Corso%20del%20Rinascimento%2040%2C%20Rome"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sant%27Ivo%20alla%20Sapienza%2C%20Corso%20del%20Rinascimento%2040%2C%20Rome",
+   "photo": {
+    "file": "Sant'Ivo_alla_Sapienza_-Rome.jpg",
+    "by": "Paris Orlando",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sant%27Ivo_alla_Sapienza_-Rome.jpg"
+   }
   },
   {
    "id": "san-carlino",
@@ -250,7 +280,13 @@
    "lat": 41.90174,
    "lng": 12.4908,
    "note": "Borromini's tiny oval church; the dome's coffering shrinks as it rises. Small enough to fit inside one of St Peter's piers.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=San%20Carlo%20alle%20Quattro%20Fontane%2C%20Via%20del%20Quirinale%2023%2C%20Rome"
+   "maps": "https://www.google.com/maps/search/?api=1&query=San%20Carlo%20alle%20Quattro%20Fontane%2C%20Via%20del%20Quirinale%2023%2C%20Rome",
+   "photo": {
+    "file": "San_Carlo_alle_Quattro_Fontane_-_Front.jpg",
+    "by": "Architas",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Carlo_alle_Quattro_Fontane_-_Front.jpg"
+   }
   },
   {
    "id": "san-clemente",
@@ -261,7 +297,13 @@
    "lat": 41.88931,
    "lng": 12.49747,
    "note": "Three churches stacked through time: a medieval basilica over an early church over a Mithraic temple. Listen for running water below.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Basilica%20di%20San%20Clemente%2C%20Via%20Labicana%2095%2C%20Rome"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Basilica%20di%20San%20Clemente%2C%20Via%20Labicana%2095%2C%20Rome",
+   "photo": {
+    "file": "Basilica_di_San_Clemente_al_Laterano_-_esterno.jpg",
+    "by": "Labicanense",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Clemente_al_Laterano_-_esterno.jpg"
+   }
   },
   {
    "id": "aventine-keyhole",
@@ -272,7 +314,13 @@
    "lat": 41.88285,
    "lng": 12.47855,
    "note": "Piranesi's only built work, a square of obelisks and trophies. Look through the keyhole at the dome of St Peter's.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Piazza%20dei%20Cavalieri%20di%20Malta%2C%20Piazza%20dei%20Cavalieri%20di%20Malta%2C%20Rome"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Piazza%20dei%20Cavalieri%20di%20Malta%2C%20Piazza%20dei%20Cavalieri%20di%20Malta%2C%20Rome",
+   "photo": {
+    "file": "Aventino_s_Maria_del_Priorato_villa_dal_giardino_1050419.JPG",
+    "by": "Lalupa",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aventino_s_Maria_del_Priorato_villa_dal_giardino_1050419.JPG"
+   }
   },
   {
    "id": "cimitero-acattolico",
@@ -283,7 +331,13 @@
    "lat": 41.87637,
    "lng": 12.47946,
    "note": "Keats and Shelley lie under cypresses beside a marble pyramid. Cats sleep on the graves.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Non-Catholic%20Cemetery%2C%20Via%20Caio%20Cestio%206%2C%20Rome"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Non-Catholic%20Cemetery%2C%20Via%20Caio%20Cestio%206%2C%20Rome",
+   "photo": {
+    "file": "Cimitero_Acattolico_Roma.jpg",
+    "by": "LuciusCommons",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cimitero_Acattolico_Roma.jpg"
+   }
   },
   {
    "id": "villa-doria-pamphilj",
@@ -294,7 +348,13 @@
    "lat": 41.88433,
    "lng": 12.44776,
    "note": "Rome's largest park: umbrella pines, formal gardens and a casino on the hill. Where the city goes to run.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Villa%20Doria%20Pamphilj%2C%20Via%20di%20San%20Pancrazio%2C%20Rome"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Villa%20Doria%20Pamphilj%2C%20Via%20di%20San%20Pancrazio%2C%20Rome",
+   "photo": {
+    "file": "Villa_Doria_Pamphilj_in_Rom.jpg",
+    "by": "Burkhard Mücke",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Villa_Doria_Pamphilj_in_Rom.jpg"
+   }
   },
   {
    "id": "mercato-testaccio",
@@ -316,7 +376,13 @@
    "lat": 41.90656,
    "lng": 12.47553,
    "note": "Augustus's altar of peace in Richard Meier's glass box by the Tiber. Ancient relief carving in full daylight.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Ara%20Pacis%2C%20Lungotevere%20in%20Augusta%2C%20Rome"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ara%20Pacis%2C%20Lungotevere%20in%20Augusta%2C%20Rome",
+   "photo": {
+    "file": "Ara_Pacis_(SW).jpg",
+    "by": "Rabax63",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ara_Pacis_%28SW%29.jpg"
+   }
   },
   {
    "id": "palazzetto-sport",
@@ -327,7 +393,13 @@
    "lat": 41.9296,
    "lng": 12.47075,
    "note": "Nervi's 1957 concrete dome resting on Y-shaped buttresses. A lesson in structure from the street.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Palazzetto%20dello%20Sport%2C%20Piazza%20Apollodoro%2C%20Rome"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Palazzetto%20dello%20Sport%2C%20Piazza%20Apollodoro%2C%20Rome",
+   "photo": {
+    "file": "Le_Palazzetto_dello_Sport_en_vue_aérienne.png",
+    "by": "HerRobin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Palazzetto_dello_Sport_en_vue_a%C3%A9rienne.png"
+   }
   },
   {
    "id": "auditorium",
@@ -338,7 +410,13 @@
    "lat": 41.92919,
    "lng": 12.47513,
    "note": "Renzo Piano's three halls like giant lute bodies around an open-air cavea. Catch a concert or simply walk around.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Auditorium%20Parco%20della%20Musica%2C%20Viale%20Pietro%20de%20Coubertin%2030%2C%20Rome"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Auditorium%20Parco%20della%20Musica%2C%20Viale%20Pietro%20de%20Coubertin%2030%2C%20Rome",
+   "photo": {
+    "file": "Auditorium_Parco_della_Musica_a_Parioli.JPG",
+    "by": "LPLT",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Auditorium_Parco_della_Musica_a_Parioli.JPG"
+   }
   },
   {
    "id": "keats-shelley",
@@ -349,7 +427,13 @@
    "lat": 41.90575,
    "lng": 12.48258,
    "note": "The room where Keats died, at the foot of the Spanish Steps, now a library for the Romantic poets. Look down on the steps from the window.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Keats-Shelley%20House%2C%20Piazza%20di%20Spagna%2026%2C%20Rome"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Keats-Shelley%20House%2C%20Piazza%20di%20Spagna%2026%2C%20Rome",
+   "photo": {
+    "file": "Keats-Shelley_House.jpg",
+    "by": "Keats1795",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Keats-Shelley_House.jpg"
+   }
   },
   {
    "id": "sant-eustachio",
@@ -393,7 +477,13 @@
    "lat": 41.90064,
    "lng": 12.47455,
    "note": "One of Europe's first public libraries, a vaulted hall lined with wooden shelves and ladders. Ask at the desk to see the reading room.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Biblioteca%20Angelica%2C%20Piazza%20di%20Sant%27Agostino%208%2C%20Rome"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Biblioteca%20Angelica%2C%20Piazza%20di%20Sant%27Agostino%208%2C%20Rome",
+   "photo": {
+    "file": "S_Eustachio_-_piazza_s_Agostino_Arcadia_e_Angelica_1150281.jpg",
+    "by": "Lalupa",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:S_Eustachio_-_piazza_s_Agostino_Arcadia_e_Angelica_1150281.jpg"
+   }
   },
   {
    "id": "hotel-locarno",

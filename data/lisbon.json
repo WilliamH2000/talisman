@@ -15,7 +15,13 @@
    "lat": 38.73782,
    "lng": -9.15351,
    "note": "Sixties modernism set in a wild garden of streams and stone paths. Ancient Egypt to Lalique inside. The garden alone is worth the trip.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Gulbenkian%20Museum%20%26%20Garden%2C%20Avenida%20de%20Berna%2045A%2C%20Lisbon"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Gulbenkian%20Museum%20%26%20Garden%2C%20Avenida%20de%20Berna%2045A%2C%20Lisbon",
+   "photo": {
+    "file": "Calouste_Gulbenkian_Museum_Exterior_37.jpg",
+    "by": "Kent Wang",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Calouste_Gulbenkian_Museum_Exterior_37.jpg"
+   }
   },
   {
    "id": "maat",
@@ -160,7 +166,13 @@
    "lat": 38.69775,
    "lng": -9.20559,
    "note": "Manueline stone carved like rope and coral, built on spice money. The two-storey cloister is the heart of it.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Jer%C3%B3nimos%20Monastery%2C%20Pra%C3%A7a%20do%20Imp%C3%A9rio%2C%20Lisbon"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Jer%C3%B3nimos%20Monastery%2C%20Pra%C3%A7a%20do%20Imp%C3%A9rio%2C%20Lisbon",
+   "photo": {
+    "file": "1502_legte_König_Manuel_I._den_Grundstein_für_das_Hieronymus_Kloster_in_Lissabon._06.jpg",
+    "by": "Holger Uwe Schmitt",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1502_legte_K%C3%B6nig_Manuel_I._den_Grundstein_f%C3%BCr_das_Hieronymus_Kloster_in_Lissabon._06.jpg"
+   }
   },
   {
    "id": "pasteis-de-belem",
@@ -182,7 +194,13 @@
    "lat": 38.69531,
    "lng": -9.20854,
    "note": "The contemporary art museum in Gregotti's stone cultural centre. The roof gardens look out over the river.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=MAC/CCB%2C%20Pra%C3%A7a%20do%20Imp%C3%A9rio%2C%20Lisbon"
+   "maps": "https://www.google.com/maps/search/?api=1&query=MAC/CCB%2C%20Pra%C3%A7a%20do%20Imp%C3%A9rio%2C%20Lisbon",
+   "photo": {
+    "file": "View_from_Padrão_dos_Descobrimentos_-_Centro_Cultural_de_Belém_(2)_-_Jul_2008.jpg",
+    "by": "Therese C",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:View_from_Padr%C3%A3o_dos_Descobrimentos_-_Centro_Cultural_de_Bel%C3%A9m_%282%29_-_Jul_2008.jpg"
+   }
   },
   {
    "id": "arte-antiga",
@@ -215,7 +233,13 @@
    "lat": 38.7143,
    "lng": -9.12481,
    "note": "A white domed church that took nearly three centuries to finish. Climb to the terrace above the river.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Pante%C3%A3o%20Nacional%2C%20Campo%20de%20Santa%20Clara%2C%20Lisbon"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Pante%C3%A3o%20Nacional%2C%20Campo%20de%20Santa%20Clara%2C%20Lisbon",
+   "photo": {
+    "file": "Exterior_of_Igreja_de_Santa_Engrácia_70.jpg",
+    "by": "Kent Wang",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_Igreja_de_Santa_Engr%C3%A1cia_70.jpg"
+   }
   },
   {
    "id": "feira-da-ladra",
@@ -226,7 +250,13 @@
    "lat": 38.71539,
    "lng": -9.12593,
    "note": "The 'thieves' market' flea market, Tuesdays and Saturdays, below the Pantheon. Tiles, records, old postcards.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Feira%20da%20Ladra%2C%20Campo%20de%20Santa%20Clara%2C%20Lisbon"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Feira%20da%20Ladra%2C%20Campo%20de%20Santa%20Clara%2C%20Lisbon",
+   "photo": {
+    "file": "Feira_da_Ladra_(3).JPG",
+    "by": "Plaats",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Feira_da_Ladra_%283%29.JPG"
+   }
   },
   {
    "id": "santa-catarina",
@@ -237,7 +267,13 @@
    "lat": 38.70945,
    "lng": -9.14772,
    "note": "A viewpoint over the bridge and the docks, where the neighbourhood gathers at sunset. A beer from the kiosk.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Miradouro%20de%20Santa%20Catarina%2C%20Rua%20de%20Santa%20Catarina%2C%20Lisbon"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Miradouro%20de%20Santa%20Catarina%2C%20Rua%20de%20Santa%20Catarina%2C%20Lisbon",
+   "photo": {
+    "file": "Miradouro_de_Santa_Catarina.jpg",
+    "by": "Filipe Rocha",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Miradouro_de_Santa_Catarina.jpg"
+   }
   },
   {
    "id": "principe-real",
@@ -270,7 +306,13 @@
    "lat": 38.72959,
    "lng": -9.17352,
    "note": "An 18th-century aqueduct that survived the earthquake. Walk across its high arches above the Alcântara valley.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Aqueduto%20das%20%C3%81guas%20Livres%2C%20Cal%C3%A7ada%20da%20Quintinha%206%2C%20Lisbon"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Aqueduto%20das%20%C3%81guas%20Livres%2C%20Cal%C3%A7ada%20da%20Quintinha%206%2C%20Lisbon",
+   "photo": {
+    "file": "Aqueduto_das_Águas_Livres2.JPG",
+    "by": "Lijealso",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aqueduto_das_%C3%81guas_Livres2.JPG"
+   }
   },
   {
    "id": "mae-dagua",
@@ -281,7 +323,13 @@
    "lat": 38.72132,
    "lng": -9.1557,
    "note": "The aqueduct's reservoir: a still, stone cathedral of water. Climb to the roof for the view.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=M%C3%A3e%20d%27%C3%81gua%20das%20Amoreiras%2C%20Pra%C3%A7a%20das%20Amoreiras%2010%2C%20Lisbon"
+   "maps": "https://www.google.com/maps/search/?api=1&query=M%C3%A3e%20d%27%C3%81gua%20das%20Amoreiras%2C%20Pra%C3%A7a%20das%20Amoreiras%2010%2C%20Lisbon",
+   "photo": {
+    "file": "Museu_da_Água.JPG",
+    "by": "Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Museu_da_%C3%81gua.JPG"
+   }
   },
   {
    "id": "arpad-szenes",
@@ -303,7 +351,13 @@
    "lat": 38.71066,
    "lng": -9.14115,
    "note": "Recorded as the oldest bookshop in the world still trading, in Chiado since 1732. Ask them to stamp your book.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Livraria%20Bertrand%2C%20Rua%20Garrett%2073%2C%20Lisbon"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Livraria%20Bertrand%2C%20Rua%20Garrett%2073%2C%20Lisbon",
+   "photo": {
+    "file": "LivrariaBertrand2.JPG",
+    "by": "69joehawkins",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:LivrariaBertrand2.JPG"
+   }
   },
   {
    "id": "a-brasileira",
@@ -314,7 +368,13 @@
    "lat": 38.71068,
    "lng": -9.14201,
    "note": "An Art Deco café of mirrors and dark wood, with Pessoa in bronze outside. A bica at the counter.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=A%20Brasileira%2C%20Rua%20Garrett%20120%2C%20Lisbon"
+   "maps": "https://www.google.com/maps/search/?api=1&query=A%20Brasileira%2C%20Rua%20Garrett%20120%2C%20Lisbon",
+   "photo": {
+    "file": "Cafe_Brasileira_in_Lisbon.jpg",
+    "by": "DIMSFIKAS",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cafe_Brasileira_in_Lisbon.jpg"
+   }
   },
   {
    "id": "oriente-station",
@@ -325,7 +385,13 @@
    "lat": 38.76782,
    "lng": -9.09922,
    "note": "Calatrava's station of white steel trees over the platforms. Arrive by metro and look up.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Gare%20do%20Oriente%2C%20Avenida%20Dom%20Jo%C3%A3o%20II%2C%20Lisbon"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Gare%20do%20Oriente%2C%20Avenida%20Dom%20Jo%C3%A3o%20II%2C%20Lisbon",
+   "photo": {
+    "file": "Lisbon_Oriente_Station_(42264380264).jpg",
+    "by": "Kent Wang",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lisbon_Oriente_Station_%2842264380264%29.jpg"
+   }
   },
   {
    "id": "museu-oriente",
@@ -336,7 +402,13 @@
    "lat": 38.7029,
    "lng": -9.17057,
    "note": "Asian art and Portugal's links with the East, in a converted 1940s cod warehouse on the docks.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Museu%20do%20Oriente%2C%20Avenida%20Bras%C3%ADlia%2C%20Lisbon"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Museu%20do%20Oriente%2C%20Avenida%20Bras%C3%ADlia%2C%20Lisbon",
+   "photo": {
+    "file": "MuseuOriente.JPG",
+    "by": "Manuel Correia",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:MuseuOriente.JPG"
+   }
   },
   {
    "id": "ginjinha",
@@ -369,7 +441,13 @@
    "lat": 38.71206,
    "lng": -9.14049,
    "note": "A Gothic church left roofless by the 1755 earthquake. Its arches stand open to the sky.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Convento%20do%20Carmo%2C%20Largo%20do%20Carmo%2C%20Lisbon"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Convento%20do%20Carmo%2C%20Largo%20do%20Carmo%2C%20Lisbon",
+   "photo": {
+    "file": "Nave_of_Igreja_do_Convento_do_Carmo_(Lisbon)_81.jpg",
+    "by": "Kent Wang",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nave_of_Igreja_do_Convento_do_Carmo_%28Lisbon%29_81.jpg"
+   }
   }
  ],
  "version": "talisman-0.4",

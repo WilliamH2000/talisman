@@ -1,11 +1,11 @@
 /* Talisman service worker */
-const VERSION = 'v17';
+const VERSION = 'v19';
 const SHELL = `talisman-shell-${VERSION}`;
 const MAP = 'talisman-map-v2';
 const MAX_MAP_ITEMS = 2500;
 
 const SHELL_FILES = [
-  './', 'index.html', 'styles.css?v=17', 'app.js?v=17', 'manifest.webmanifest',
+  './', 'index.html', 'styles.css?v=19', 'app.js?v=19', 'manifest.webmanifest',
   'data/cities.json', 'data/paris.json', 'data/london.json', 'data/rome.json', 'data/lisbon.json', 'data/copenhagen.json', 'data/milan.json', 'data/vienna.json', 'data/barcelona.json', 'data/berlin.json', 'data/amsterdam.json',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/mark.svg', 'icons/favicon.png',
   'vendor/maplibre/maplibre-gl.css', 'vendor/maplibre/maplibre-gl.js'

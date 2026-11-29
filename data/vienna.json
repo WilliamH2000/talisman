@@ -201,7 +201,13 @@
    "lat": 48.19154,
    "lng": 16.38089,
    "note": "A Baroque palace on a terraced garden, with Klimt's Kiss upstairs. Walk down through the gardens afterwards.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Belvedere%2C%20Prinz-Eugen-Stra%C3%9Fe%2027%2C%20Vienna"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Belvedere%2C%20Prinz-Eugen-Stra%C3%9Fe%2027%2C%20Vienna",
+   "photo": {
+    "file": "Palacio_Belvedere,_Viena,_Austria,_2020-02-01,_DD_93-95_HDR.jpg",
+    "by": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Palacio_Belvedere%2C_Viena%2C_Austria%2C_2020-02-01%2C_DD_93-95_HDR.jpg"
+   }
   },
   {
    "id": "leopold",
@@ -212,7 +218,13 @@
    "lat": 48.20259,
    "lng": 16.35907,
    "note": "The world's largest Schiele collection, in a white limestone cube in the MuseumsQuartier.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Leopold%20Museum%2C%20Museumsplatz%201%2C%20Vienna"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Leopold%20Museum%2C%20Museumsplatz%201%2C%20Vienna",
+   "photo": {
+    "file": "Wien_07_Leopold_Museum_a.jpg",
+    "by": "Gugerell",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_07_Leopold_Museum_a.jpg"
+   }
   },
   {
    "id": "albertina",
@@ -223,7 +235,13 @@
    "lat": 48.20464,
    "lng": 16.36826,
    "note": "A palace of drawings and prints, Dürer's hare among them. Hollein's flying roof blade marks the entrance.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Albertina%2C%20Albertinaplatz%201%2C%20Vienna"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Albertina%2C%20Albertinaplatz%201%2C%20Vienna",
+   "photo": {
+    "file": "Wien_-_Albertina.JPG",
+    "by": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Albertina.JPG"
+   }
   },
   {
    "id": "wien-museum",
@@ -256,7 +274,13 @@
    "lat": 48.14933,
    "lng": 16.43866,
    "note": "Beethoven, Brahms and Schubert in the musicians' plots, and a Jugendstil church by Max Hegele. Bring time; it's huge.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Zentralfriedhof%2C%20Simmeringer%20Hauptstra%C3%9Fe%20234%2C%20Vienna"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Zentralfriedhof%2C%20Simmeringer%20Hauptstra%C3%9Fe%20234%2C%20Vienna",
+   "photo": {
+    "file": "Simmering_(Wien)_-_Luegerkirche_(1).JPG",
+    "by": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Simmering_%28Wien%29_-_Luegerkirche_%281%29.JPG"
+   }
   },
   {
    "id": "werkbundsiedlung",
@@ -267,7 +291,13 @@
    "lat": 48.17991,
    "lng": 16.2695,
    "note": "A 1932 model estate of small modernist houses by Loos, Rietveld, Neutra and others. A walk through a manifesto.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Werkbundsiedlung%2C%20Jagdschlossgasse%2C%20Vienna"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Werkbundsiedlung%2C%20Jagdschlossgasse%2C%20Vienna",
+   "photo": {
+    "file": "Hietzing_(Wien)_-_Werkbundsiedlung,_Veitingergasse_87-93_(2).JPG",
+    "by": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hietzing_%28Wien%29_-_Werkbundsiedlung%2C_Veitingergasse_87-93_%282%29.JPG"
+   }
   },
   {
    "id": "wotruba",
@@ -278,7 +308,13 @@
    "lat": 48.14763,
    "lng": 16.25345,
    "note": "A church built from 152 concrete blocks, piled like a sculpture on a hill. Opening hours are limited.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Wotruba%20Church%2C%20Rysergasse%20/%20Georgsgasse%2C%20Vienna"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Wotruba%20Church%2C%20Rysergasse%20/%20Georgsgasse%2C%20Vienna",
+   "photo": {
+    "file": "Wien_-_Wotrubakirche_(3b).JPG",
+    "by": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Wotrubakirche_%283b%29.JPG"
+   }
   },
   {
    "id": "majolikahaus",
@@ -289,7 +325,13 @@
    "lat": 48.19748,
    "lng": 16.35919,
    "note": "Wagner's apartment block faced in flowering tiles, beside its gilded neighbour. Best from the Naschmarkt.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Majolikahaus%2C%20Linke%20Wienzeile%2040%2C%20Vienna"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Majolikahaus%2C%20Linke%20Wienzeile%2040%2C%20Vienna",
+   "photo": {
+    "file": "Majolikahaus_gesamt_2.jpg",
+    "by": "Thomas Ledl",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Majolikahaus_gesamt_2.jpg"
+   }
   },
   {
    "id": "naschmarkt",
@@ -300,7 +342,13 @@
    "lat": 48.19818,
    "lng": 16.36262,
    "note": "A long market on the river cover, with stalls, cafés and Saturday's flea market. Breakfast, then browse.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Naschmarkt%2C%20Naschmarkt%2C%20Vienna"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Naschmarkt%2C%20Naschmarkt%2C%20Vienna",
+   "photo": {
+    "file": "Wien_-_Naschmarkt.JPG",
+    "by": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Naschmarkt.JPG"
+   }
   },
   {
    "id": "hawelka",
@@ -311,7 +359,13 @@
    "lat": 48.20796,
    "lng": 16.36981,
    "note": "A smoky-brown café of artists and writers, little changed since the 1940s. Buchteln come out of the oven late in the evening.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Hawelka%2C%20Dorotheergasse%206%2C%20Vienna"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Hawelka%2C%20Dorotheergasse%206%2C%20Vienna",
+   "photo": {
+    "file": "Hawelka01.jpg",
+    "by": "Priwo",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Hawelka01.jpg"
+   }
   },
   {
    "id": "braeunerhof",
@@ -322,7 +376,13 @@
    "lat": 48.2072,
    "lng": 16.36865,
    "note": "Thomas Bernhard's café: newspapers, plain marble tables, unhurried waiters. The least touristy of the classics.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Br%C3%A4unerhof%2C%20Stallburggasse%202%2C%20Vienna"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Br%C3%A4unerhof%2C%20Stallburggasse%202%2C%20Vienna",
+   "photo": {
+    "file": "Wien_Café_Bräunerhof_abends.jpg",
+    "by": "Andreas Praefcke",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_Caf%C3%A9_Br%C3%A4unerhof_abends.jpg"
+   }
   },
   {
    "id": "schwarzes-kameel",
@@ -344,7 +404,13 @@
    "lat": 48.20861,
    "lng": 16.36721,
    "note": "The old court confectioner, all mirrors and glass cases of cakes. Watch the pastry chefs through the window.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Demel%2C%20Kohlmarkt%2014%2C%20Vienna"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Demel%2C%20Kohlmarkt%2014%2C%20Vienna",
+   "photo": {
+    "file": "Demel_aussen.jpg",
+    "by": "Johann Werfring",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Demel_aussen.jpg"
+   }
   },
   {
    "id": "palmenhaus",
@@ -355,7 +421,13 @@
    "lat": 48.18422,
    "lng": 16.3029,
    "note": "An 1882 iron-and-glass palm house in the palace park, with three climate zones. Visit on a grey winter day.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Palmenhaus%20Sch%C3%B6nbrunn%2C%20Sch%C3%B6nbrunn%20Palace%20Park%2C%20Vienna"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Palmenhaus%20Sch%C3%B6nbrunn%2C%20Sch%C3%B6nbrunn%20Palace%20Park%2C%20Vienna",
+   "photo": {
+    "file": "Wien_-_Palmenhaus_Schönbrunn_(b).JPG",
+    "by": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Palmenhaus_Sch%C3%B6nbrunn_%28b%29.JPG"
+   }
   },
   {
    "id": "freud-museum",
@@ -366,7 +438,13 @@
    "lat": 48.21866,
    "lng": 16.36305,
    "note": "The flat and practice where Freud worked for 47 years. The waiting room remains as it was.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Sigmund%20Freud%20Museum%2C%20Berggasse%2019%2C%20Vienna"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sigmund%20Freud%20Museum%2C%20Berggasse%2019%2C%20Vienna",
+   "photo": {
+    "file": "Wien_-_Sigmund_Freud_Museum_(b).JPG",
+    "by": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Sigmund_Freud_Museum_%28b%29.JPG"
+   }
   },
   {
    "id": "musikverein",
@@ -377,7 +455,13 @@
    "lat": 48.20049,
    "lng": 16.37273,
    "note": "The Golden Hall, gilded caryatids and near-perfect acoustics. Hear anything here.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Musikverein%2C%20Musikvereinsplatz%201%2C%20Vienna"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Musikverein%2C%20Musikvereinsplatz%201%2C%20Vienna",
+   "photo": {
+    "file": "Wien_-_Haus_des_Wiener_Musikvereins_(1).JPG",
+    "by": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Haus_des_Wiener_Musikvereins_%281%29.JPG"
+   }
   },
   {
    "id": "riesenrad",
@@ -388,7 +472,13 @@
    "lat": 48.21674,
    "lng": 16.39591,
    "note": "The 1897 Ferris wheel with its wooden cabins, made famous by The Third Man. Go round once at dusk.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Wiener%20Riesenrad%2C%20Riesenradplatz%201%2C%20Vienna"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Wiener%20Riesenrad%2C%20Riesenradplatz%201%2C%20Vienna",
+   "photo": {
+    "file": "Wien_Riesenrad.jpg",
+    "by": "Thomas Ledl",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_Riesenrad.jpg"
+   }
   },
   {
    "id": "augarten",
@@ -399,7 +489,13 @@
    "lat": 48.22232,
    "lng": 16.37993,
    "note": "Porcelain made by hand in a Baroque palace in the Augarten park. The shop sells pieces designed by Josef Hoffmann.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Augarten%20Porcelain%2C%20Obere%20Augartenstra%C3%9Fe%201%2C%20Vienna"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Augarten%20Porcelain%2C%20Obere%20Augartenstra%C3%9Fe%201%2C%20Vienna",
+   "photo": {
+    "file": "Wien_-_Palais_Augarten_(2).JPG",
+    "by": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Palais_Augarten_%282%29.JPG"
+   }
   }
  ],
  "version": "talisman-0.4",

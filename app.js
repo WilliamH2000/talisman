@@ -315,12 +315,31 @@
       if (animateList && ul.children.length < 14) { li.classList.add('enter'); li.style.setProperty('--i', ul.children.length); }
       ul.appendChild(li);
     }
+    renderHighlights();
     const city = state.cities.get(state.slug);
     const s = $('#status');
     if (state.me && city) {
       const far = haversine(state.me, [city.center[0], city.center[1]]) > 30000;
       s.textContent = far ? `${list.length} places · you're ${fmtDist(haversine(state.me, city.center))} away` : `${list.length} places · nearest first`;
     } else s.textContent = `${list.length} ${list.length === 1 ? 'place' : 'places'}`;
+  }
+  function renderHighlights() {
+    const box = $('#highlights');
+    const show = state.tab === 'all' && !state.q && state.cat === 'All';
+    if (!show) { box.innerHTML = ''; return; }
+    const picks = state.places.filter(p => p.photo).slice(0, 10);
+    if (picks.length < 3) { box.innerHTML = ''; return; }
+    if (box.dataset.city === state.slug && box.children.length) return;
+    box.dataset.city = state.slug;
+    box.innerHTML = '<h4 class="sec">Highlights</h4>';
+    const rail = el('div', 'hl-rail');
+    for (const p of picks) {
+      const c = el('button', 'hl-card');
+      c.innerHTML = `<img src="${photoUrl(p, 600)}" alt="" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"><span class="hl-shade"></span><span class="hl-text"><span class="hl-cat">${esc(p.category)}</span><span class="hl-name">${esc(p.name)}</span></span>`;
+      c.onclick = () => openPlace(p.id);
+      rail.appendChild(c);
+    }
+    box.appendChild(rail);
   }
   function renderAll() { renderChips(); renderList(); refreshMarkers(); }
 
@@ -399,12 +418,14 @@
     const dv = $('#detailView'); if (!quiet) { dv.classList.remove('enter'); void dv.offsetWidth; dv.classList.add('enter'); }
     $('#backLabel').textContent = state.cities.get(state.slug)?.city || 'All places';
     const isSaved = state.saved.has(k), isVisited = state.visited.has(k);
-    const fig = p.photo ? `<figure class="photo"><img src="${photoUrl(p, 1000)}" alt="${esc(p.name)}" loading="eager" onload="this.closest('figure').classList.add('loaded')" onerror="this.closest('figure').remove()">
-        <figcaption><a href="${p.photo.source}" target="_blank" rel="noopener">${esc(p.photo.by)}</a> · ${esc(p.photo.license)}</figcaption></figure>` : `<figure class="photo sketch-hero loaded">${sketch(p, 'big')}</figure>`;
+    const hero = p.photo
+      ? `<figure class="hero has-photo"><img src="${photoUrl(p, 1400)}" alt="${esc(p.name)}" loading="eager" onload="this.closest('figure').classList.add('loaded')" onerror="this.closest('figure').classList.replace('has-photo','no-photo');this.remove()">
+          <div class="hero-text"><div class="kicker">${esc(p.category)} <span class="dot-sep">·</span> ${esc(p.area)}</div><h2>${esc(p.name)}</h2></div>
+          <figcaption><a href="${p.photo.source}" target="_blank" rel="noopener">${esc(p.photo.by)}</a> · ${esc(p.photo.license)}</figcaption></figure>`
+      : `<figure class="hero no-photo">${sketch(p, 'big')}<div class="hero-text"><div class="kicker">${esc(p.category)} <span class="dot-sep">·</span> ${esc(p.area)}</div><h2>${esc(p.name)}</h2></div></figure>`;
     const dist = state.me && p._d < 100000 ? `<span class="dot-sep">·</span>${fmtDist(p._d)}` : '';
-    $('#detail').innerHTML = `${fig}<div class="dbody">
-      <div class="kicker">${esc(p.category)} <span class="dot-sep">·</span> ${esc(p.area)}</div>
-      <h2>${esc(p.name)}</h2>
+    $('#miniTitle').textContent = p.name;
+    $('#detail').innerHTML = `${hero}<div class="dbody">
       <p class="addr">${esc(p.address || '')}${dist}</p>
       <div class="ring-actions">
         <a class="ra primary" href="${directionsUrl(p)}" target="_blank" rel="noopener"><span>${ICON.walk}</span>Walk</a>
@@ -414,6 +435,7 @@
         <a class="ra" href="${mapsUrl(p)}" target="_blank" rel="noopener"><span>${ICON.maps}</span>Maps</a>
       </div>
       <p class="note">${esc(p.note || '')}</p>
+      <dl class="facts"><div><dt>Category</dt><dd>${esc(p.category)}</dd></div><div><dt>Area</dt><dd>${esc(p.area)}</dd></div><div><dt>City</dt><dd>${esc(state.cities.get(state.slug)?.city || '')}</dd></div></dl>
       <div class="notes">
         <label for="noteInput">Beta note</label>
         <textarea id="noteInput" placeholder="What worked, what didn't, what's missing…">${esc(state.notes[k] || '')}</textarea>
@@ -449,8 +471,7 @@
       rail.appendChild(c);
     }
     nb.appendChild(rail);
-    $('#detailView').scrollTop = 0;
-    if (sheet.dataset.state === 'peek') setSheet('half');
+    $('#detailView').scrollTop = 0; $('#detailView').classList.remove('scrolled');
     refreshMarkers();
     if (!quiet) setTimeout(() => focusOn([p.lng, p.lat]), 340);
   }
@@ -478,6 +499,10 @@
     renderList();
   }
   $('#backBtn').onclick = closePlace;
+  $('#detailView').addEventListener('scroll', e => {
+    const hero = $('#detail .hero'); const lim = hero ? hero.offsetHeight - 90 : 200;
+    e.currentTarget.classList.toggle('scrolled', e.currentTarget.scrollTop > lim);
+  }, { passive: true });
 
   // ---------- cities ----------
   const cache = {};
@@ -625,6 +650,16 @@
     if (near) startLocation(true); else setTimeout(() => fitAll(), 60);
   }
   $('#nearBtn').onclick = () => enter(true);
+  function startSlideshow() {
+    const bg = $('#openingBg'); const covers = state.index.cities.filter(c => c.cover);
+    if (!covers.length) return;
+    bg.innerHTML = covers.map((c, i) => `<img src="https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(c.cover.file)}?width=1200" alt="" ${i ? 'loading="lazy"' : ''} onload="this.dataset.ok=1">`).join('') + '<span class="ob-shade"></span>';
+    opening.classList.add('photo');
+    const imgs = [...bg.querySelectorAll('img')]; let i = 0;
+    const show = () => { imgs.forEach((im, j) => im.classList.toggle('on', j === i)); };
+    show();
+    setInterval(() => { if (opening.classList.contains('hidden')) return; let n = 0; do { i = (i + 1) % imgs.length; n++; } while (!imgs[i].dataset.ok && n < imgs.length); show(); }, 5200);
+  }
 
   window.addEventListener('hashchange', async () => {
     const h = safeDecode(location.hash.slice(1));
@@ -645,6 +680,7 @@
       const start = state.cities.has(hs) ? hs : state.slug;
       await setCity(start, { fit: true });
       renderCityPickers();
+      try { startSlideshow(); } catch {}
       if (state.me) { updateDistances(); renderList(); }
       if (hid && state.byId.has(hid)) { opening.classList.add('hidden'); openPlace(hid, { fromHash: true }); }
       if (isIOS && !standalone && !store.get('installHinted2', false)) {

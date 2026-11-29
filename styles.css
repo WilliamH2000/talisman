@@ -286,3 +286,74 @@ body.no-map .fab,body.no-map .handle-zone{display:none}
 #detail .sketch-hero .sk1{stroke-width:.9}
 @keyframes sketchIn{from{opacity:0;transform:translateY(6px) scale(.97)}to{opacity:1;transform:none}}
 .nc-mono,.nc-glyph{display:none}
+
+/* ---------- 1.0: immersive place view ---------- */
+.place{position:fixed;inset:0;z-index:800;background:var(--paper);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding-bottom:calc(var(--safe-b) + 40px)}
+.place.enter{animation:placeIn .5s var(--ease) both}
+@keyframes placeIn{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+.place .back{position:fixed;top:calc(var(--safe-t) + 12px);left:14px;z-index:3;width:44px;height:44px;padding:0;border-radius:50%;justify-content:center;background:rgba(255,255,255,.85);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 2px 12px rgba(0,0,0,.12);color:var(--ink)}
+.place .back span{display:none}
+.mini-bar{position:fixed;top:0;left:0;right:0;z-index:2;height:calc(var(--safe-t) + 68px);padding:calc(var(--safe-t) + 22px) 70px 0;text-align:center;background:rgba(255,255,255,.86);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border-bottom:1px solid rgba(17,18,20,.06);font-family:var(--serif);font-size:20px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;transform:translateY(-8px);transition:opacity .25s,transform .25s;pointer-events:none}
+.place.scrolled .mini-bar{opacity:1;transform:none}
+#detail{max-width:720px;margin:0 auto}
+.hero{position:relative;margin:0;height:min(62vh,560px);overflow:hidden;background:var(--fill)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s var(--ease)}
+.hero.loaded img{opacity:1;animation:drift 9s var(--ease) both}
+.hero.has-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 45%,rgba(0,0,0,.66) 100%);pointer-events:none}
+.hero-text{position:absolute;left:22px;right:22px;bottom:26px;z-index:1}
+.hero .kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
+.hero h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,11vw,60px);line-height:.98;margin:8px 0 0;letter-spacing:-.01em}
+.hero.has-photo .kicker{color:rgba(255,255,255,.82)}
+.hero.has-photo h2{color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.25)}
+.hero.has-photo .dot-sep{color:rgba(255,255,255,.5)}
+.hero figcaption{position:absolute;right:12px;top:calc(var(--safe-t) + 22px);z-index:1;font-size:9px;color:rgba(255,255,255,.75);max-width:55%;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hero figcaption a{color:inherit}
+.hero.no-photo{height:auto;min-height:46vh;display:flex;flex-direction:column;justify-content:flex-end;background:radial-gradient(120% 80% at 50% 30%,#FBFBFA 0%,#EFEFEC 100%);padding-top:calc(var(--safe-t) + 70px)}
+.hero.no-photo .sketch{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:min(52%,300px);height:auto;animation:sketchIn 1.1s var(--ease) both}
+.hero.no-photo .sk1{stroke-width:.8}
+.hero.no-photo .hero-text{position:relative;left:auto;right:auto;bottom:auto;padding:0 22px 22px}
+.hero.no-photo .kicker{color:var(--mute)}
+.hero.no-photo h2{color:var(--ink)}
+.dbody{padding:20px 22px 0}
+#detail .addr{margin:0 0 22px;color:var(--mute);font-size:14px}
+#detail .note{font-size:23px;line-height:1.42;margin:4px 0 26px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:0 0 26px}
+.facts div{background:var(--paper);padding:14px}
+.facts dt{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);font-weight:500;margin-bottom:4px}
+.facts dd{margin:0;font-size:14px;color:var(--ink)}
+#nearby{max-width:720px;margin:0 auto;padding:8px 22px 0}
+#nearby .near-rail{margin:0 -22px;padding:0 22px 8px}
+
+/* ---------- highlights rail in the city sheet ---------- */
+#highlights .sec{margin:6px 0 10px}
+.hl-rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px 10px;padding:0 20px 6px;scrollbar-width:none}
+.hl-rail::-webkit-scrollbar{display:none}
+.hl-card{position:relative;flex:0 0 64%;max-width:260px;aspect-ratio:4/5;border-radius:20px;overflow:hidden;scroll-snap-align:start;scroll-margin-left:20px;background:var(--fill);border:0;padding:0;text-align:left}
+.hl-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s,transform .8s var(--ease)}
+.hl-card img.ok{opacity:1}
+.hl-card:active img{transform:scale(1.03)}
+.hl-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.62) 100%)}
+.hl-text{position:absolute;left:14px;right:14px;bottom:14px;display:flex;flex-direction:column;gap:4px;color:#fff}
+.hl-cat{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.8);font-weight:500}
+.hl-name{font-family:var(--serif);font-size:26px;line-height:1.02}
+
+/* ---------- list rows: larger imagery ---------- */
+.item{grid-template-columns:58px 1fr auto!important;padding:11px 0}
+.item .thumb,.item .glyph{width:58px!important;height:58px!important;border-radius:14px!important}
+.item .thumb.sk .sketch{width:44px;height:34px}
+
+/* ---------- opening as a photograph ---------- */
+.opening-bg{position:absolute;inset:0;z-index:0;overflow:hidden;background:#151617}
+.opening-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity 1.6s ease,transform 7s linear}
+.opening-bg img.on{opacity:1;transform:scale(1)}
+.ob-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.15) 40%,rgba(0,0,0,.72) 100%)}
+.opening>*:not(.opening-bg){position:relative;z-index:1}
+.opening.photo h1{color:#fff}
+.opening.photo .desc{color:rgba(255,255,255,.75)}
+.opening.photo .rule{background:#fff}
+.opening.photo .tag{color:rgba(255,255,255,.9)}
+.opening.photo .cta{background:#fff;color:var(--ink)}
+.opening.photo .open-cities .lbl{color:rgba(255,255,255,.7)}
+.opening.photo .foot{color:rgba(255,255,255,.4)}
+.opening.photo .open-mark{box-shadow:0 14px 34px rgba(0,0,0,.4)}
+.opening.photo .city-card{box-shadow:0 12px 30px rgba(0,0,0,.35)}

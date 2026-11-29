@@ -167,7 +167,13 @@
    "lat": 52.35837,
    "lng": 4.88109,
    "note": "Rietveld's building and Kurokawa's oval wing, holding the largest Van Gogh collection. Book the first slot.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Van%20Gogh%20Museum%2C%20Museumplein%206%2C%20Amsterdam"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Van%20Gogh%20Museum%2C%20Museumplein%206%2C%20Amsterdam",
+   "photo": {
+    "file": "Van_Gogh_Museum.jpg",
+    "by": "Warrox",
+    "license": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_Museum.jpg"
+   }
   },
   {
    "id": "rembrandthuis",
@@ -178,7 +184,13 @@
    "lat": 52.36937,
    "lng": 4.90123,
    "note": "The house where Rembrandt lived and worked, his studio and cabinet of curiosities restored. Etching demonstrations most days.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Rembrandt%20House%2C%20Jodenbreestraat%204%2C%20Amsterdam"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Rembrandt%20House%2C%20Jodenbreestraat%204%2C%20Amsterdam",
+   "photo": {
+    "file": "Rembrandshuis.jpg",
+    "by": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rembrandshuis.jpg"
+   }
   },
   {
    "id": "ons-lieve-heer",
@@ -189,7 +201,13 @@
    "lat": 52.3751,
    "lng": 4.89929,
    "note": "A hidden Catholic church in the attic of a canal house, from when Catholic worship was banned. Astonishing.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Our%20Lord%20in%20the%20Attic%2C%20Oudezijds%20Voorburgwal%2038%2C%20Amsterdam"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Our%20Lord%20in%20the%20Attic%2C%20Oudezijds%20Voorburgwal%2038%2C%20Amsterdam",
+   "photo": {
+    "file": "Ons'_Lieve_Heer_op_Solder_2396.jpg",
+    "by": "C messier",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ons%27_Lieve_Heer_op_Solder_2396.jpg"
+   }
   },
   {
    "id": "huis-marseille",
@@ -200,7 +218,13 @@
    "lat": 52.36764,
    "lng": 4.88484,
    "note": "Photography across two connected canal houses with a garden. Calm and well curated.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Huis%20Marseille%2C%20Keizersgracht%20401%2C%20Amsterdam"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Huis%20Marseille%2C%20Keizersgracht%20401%2C%20Amsterdam",
+   "photo": {
+    "file": "Huis_Marseille,_Museum_voor_Fotografie_–_Grachtenzijde_gevels.jpg",
+    "by": "Hmamsterdahm",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Huis_Marseille%2C_Museum_voor_Fotografie_%E2%80%93_Grachtenzijde_gevels.jpg"
+   }
   },
   {
    "id": "foam",
@@ -211,7 +235,13 @@
    "lat": 52.36412,
    "lng": 4.89302,
    "note": "Photography in a canal house, with young photographers alongside the masters.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Foam%2C%20Keizersgracht%20609%2C%20Amsterdam"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Foam%2C%20Keizersgracht%20609%2C%20Amsterdam",
+   "photo": {
+    "file": "Keizersgracht_609,_Amsterdam.JPG",
+    "by": "Dqfn13",
+    "license": "CC BY-SA 3.0 nl",
+    "source": "https://commons.wikimedia.org/wiki/File:Keizersgracht_609%2C_Amsterdam.JPG"
+   }
   },
   {
    "id": "scheepvaartmuseum",
@@ -222,7 +252,13 @@
    "lat": 52.37201,
    "lng": 4.91495,
    "note": "A naval storehouse with a glass courtyard roof patterned like a nautical chart. A replica East Indiaman moored outside.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Het%20Scheepvaartmuseum%2C%20Kattenburgerplein%201%2C%20Amsterdam"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Het%20Scheepvaartmuseum%2C%20Kattenburgerplein%201%2C%20Amsterdam",
+   "photo": {
+    "file": "Nederlands_Scheepvaartmuseum_2024.jpg",
+    "by": "Fernando",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nederlands_Scheepvaartmuseum_2024.jpg"
+   }
   },
   {
    "id": "nemo",
@@ -244,7 +280,13 @@
    "lat": 52.37455,
    "lng": 4.88399,
    "note": "Rembrandt is buried here somewhere. Climb the tower for the city's best view.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Westerkerk%2C%20Prinsengracht%20281%2C%20Amsterdam"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Westerkerk%2C%20Prinsengracht%20281%2C%20Amsterdam",
+   "photo": {
+    "file": "Amsterdam_(NL),_Westerkerk_--_2015_--_7186.jpg",
+    "by": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Amsterdam_%28NL%29%2C_Westerkerk_--_2015_--_7186.jpg"
+   }
   },
   {
    "id": "oude-kerk",
@@ -255,7 +297,13 @@
    "lat": 52.37436,
    "lng": 4.89807,
    "note": "The city's oldest building, a wooden-vaulted church now hosting contemporary art. Surrounded by the red-light district.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Oude%20Kerk%2C%20Oudekerksplein%2023%2C%20Amsterdam"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Oude%20Kerk%2C%20Oudekerksplein%2023%2C%20Amsterdam",
+   "photo": {
+    "file": "Amsterdam-508-Oude_Kerk-2010-gje.jpg",
+    "by": "Gerd Eichmann",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Amsterdam-508-Oude_Kerk-2010-gje.jpg"
+   }
   },
   {
    "id": "de-bazel",
@@ -277,7 +325,13 @@
    "lat": 52.3572,
    "lng": 4.86412,
    "note": "The city's park: lawns, ponds and an open-air theatre. Hire a bike and drift.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Vondelpark%2C%20Vondelpark%2C%20Amsterdam"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Vondelpark%2C%20Vondelpark%2C%20Amsterdam",
+   "photo": {
+    "file": "Amsterdam,_Vondelpark,_at_the_pond-2.jpg",
+    "by": "Dguendel",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Amsterdam%2C_Vondelpark%2C_at_the_pond-2.jpg"
+   }
   },
   {
    "id": "westergas",
@@ -288,7 +342,13 @@
    "lat": 52.38663,
    "lng": 4.87098,
    "note": "A gasworks turned park, with cafés, cinemas and events in the old industrial buildings.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Westergasfabriek%2C%20Pazzanistraat%2C%20Amsterdam"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Westergasfabriek%2C%20Pazzanistraat%2C%20Amsterdam",
+   "photo": {
+    "file": "Westerpark_westergasfabriek.jpg",
+    "by": "Arch",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Westerpark_westergasfabriek.jpg"
+   }
   },
   {
    "id": "ndsm",
@@ -321,7 +381,13 @@
    "lat": 52.35567,
    "lng": 4.87968,
    "note": "The great hall with celebrated acoustics. Look out for the free lunchtime concerts.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Concertgebouw%2C%20Concertgebouwplein%2010%2C%20Amsterdam"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Concertgebouw%2C%20Concertgebouwplein%2010%2C%20Amsterdam",
+   "photo": {
+    "file": "Concertgebouw_from_Museumplein_2539.jpg",
+    "by": "C messier",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Concertgebouw_from_Museumplein_2539.jpg"
+   }
   },
   {
    "id": "tuschinski",
@@ -332,7 +398,13 @@
    "lat": 52.36651,
    "lng": 4.89471,
    "note": "A 1921 picture palace of Art Deco and Amsterdam School excess. See any film in the main hall.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Path%C3%A9%20Tuschinski%2C%20Reguliersbreestraat%2026%E2%80%9334%2C%20Amsterdam"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Path%C3%A9%20Tuschinski%2C%20Reguliersbreestraat%2026%E2%80%9334%2C%20Amsterdam",
+   "photo": {
+    "file": "Interieur,_de_filmzaal_met_balkons_-_Amsterdam_-_20356832_-_RCE.jpg",
+    "by": "R. Hoogewoud",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Interieur%2C_de_filmzaal_met_balkons_-_Amsterdam_-_20356832_-_RCE.jpg"
+   }
   },
   {
    "id": "cafe-hoppe",

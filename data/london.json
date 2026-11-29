@@ -196,7 +196,13 @@
    "lat": 51.50704,
    "lng": -0.11453,
    "note": "Lasdun's terraced concrete on the river, all decks and fly towers. Walk the terraces at dusk even without a ticket.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=National%20Theatre%2C%20Upper%20Ground%2C%20SE1%209PX%2C%20London"
+   "maps": "https://www.google.com/maps/search/?api=1&query=National%20Theatre%2C%20Upper%20Ground%2C%20SE1%209PX%2C%20London",
+   "photo": {
+    "file": "The_National_Theatre,_South_Bank,_London_-_geograph.org.uk_-_1861458.jpg",
+    "by": "Anthony O'Neil",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_National_Theatre%2C_South_Bank%2C_London_-_geograph.org.uk_-_1861458.jpg"
+   }
   },
   {
    "id": "tate-modern",
@@ -207,7 +213,13 @@
    "lat": 51.50743,
    "lng": -0.09934,
    "note": "A power station turned gallery; the Turbine Hall is the city's largest room. Climb the Blavatnik tower for the view.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Tate%20Modern%2C%20Bankside%2C%20SE1%209TG%2C%20London"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Tate%20Modern%2C%20Bankside%2C%20SE1%209TG%2C%20London",
+   "photo": {
+    "file": "Tate_Modern_-_Bankside_Power_Station.jpg",
+    "by": "Acabashi",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tate_Modern_-_Bankside_Power_Station.jpg"
+   }
   },
   {
    "id": "serpentine",
@@ -229,7 +241,13 @@
    "lat": 51.49992,
    "lng": -0.20016,
    "note": "A 1960s hyperbolic copper roof sheltering a new museum inside. Look up from the atrium stair.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Design%20Museum%2C%20224%E2%80%93238%20Kensington%20High%20Street%2C%20W8%206AG%2C%20London"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Design%20Museum%2C%20224%E2%80%93238%20Kensington%20High%20Street%2C%20W8%206AG%2C%20London",
+   "photo": {
+    "file": "Design_Museum_(2)_(geograph_5246509).jpg",
+    "by": "Anthony O'Neil",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Design_Museum_%282%29_%28geograph_5246509%29.jpg"
+   }
   },
   {
    "id": "va-cast-courts",
@@ -240,7 +258,13 @@
    "lat": 51.49688,
    "lng": -0.17164,
    "note": "Plaster copies of Trajan's Column and Michelangelo's David, gathered under two Victorian skylit halls. Then the garden café.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=V%26A%20Cast%20Courts%2C%20Cromwell%20Road%2C%20SW7%202RL%2C%20London"
+   "maps": "https://www.google.com/maps/search/?api=1&query=V%26A%20Cast%20Courts%2C%20Cromwell%20Road%2C%20SW7%202RL%2C%20London",
+   "photo": {
+    "file": "The_V&A_Renaissance-8670_copy.jpg",
+    "by": "mgaylard.co.uk",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_V%26A_Renaissance-8670_copy.jpg"
+   }
   },
   {
    "id": "royal-academy",
@@ -251,7 +275,13 @@
    "lat": 51.50928,
    "lng": -0.13974,
    "note": "A Palladian courtyard off Piccadilly, linked by Chipperfield to the old Senate House behind. The Summer Exhibition is part of London's year.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Royal%20Academy%20of%20Arts%2C%20Burlington%20House%2C%20Piccadilly%2C%20W1J%200BD%2C%20London"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Royal%20Academy%20of%20Arts%2C%20Burlington%20House%2C%20Piccadilly%2C%20W1J%200BD%2C%20London",
+   "photo": {
+    "file": "Royal_Academy.jpg",
+    "by": "amandabhslater",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Academy.jpg"
+   }
   },
   {
    "id": "kenwood",
@@ -262,7 +292,13 @@
    "lat": 51.57155,
    "lng": -0.16734,
    "note": "Robert Adam's library and a Rembrandt self-portrait, at the top of Hampstead Heath. Free, with a walk across the heath to get there.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Kenwood%20House%2C%20Hampstead%20Lane%2C%20NW3%207JR%2C%20London"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Kenwood%20House%2C%20Hampstead%20Lane%2C%20NW3%207JR%2C%20London",
+   "photo": {
+    "file": "Kenwood_House_2.jpg",
+    "by": "MrsEllacott",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kenwood_House_2.jpg"
+   }
   },
   {
    "id": "highgate-cemetery",
@@ -273,7 +309,13 @@
    "lat": 51.56778,
    "lng": -0.14859,
    "note": "Victorian catacombs and an Egyptian avenue overgrown with ivy. The West side is seen on guided tours; the East is open to wander.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Highgate%20Cemetery%2C%20Swain%27s%20Lane%2C%20N6%206PJ%2C%20London"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Highgate%20Cemetery%2C%20Swain%27s%20Lane%2C%20N6%206PJ%2C%20London",
+   "photo": {
+    "file": "Highgate_Cemetery_East.JPG",
+    "by": "Panyd",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Highgate_Cemetery_East.JPG"
+   }
   },
   {
    "id": "2-willow-road",
@@ -284,7 +326,13 @@
    "lat": 51.5572,
    "lng": -0.16914,
    "note": "Ernő Goldfinger's own modernist house, still furnished as he lived in it, art collection and all. Small timed tours.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=2%20Willow%20Road%2C%202%20Willow%20Road%2C%20NW3%201TH%2C%20London"
+   "maps": "https://www.google.com/maps/search/?api=1&query=2%20Willow%20Road%2C%202%20Willow%20Road%2C%20NW3%201TH%2C%20London",
+   "photo": {
+    "file": "1_2_3_Willow_Road_Hampstead_London_20050924.JPG",
+    "by": "Timffl",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:1_2_3_Willow_Road_Hampstead_London_20050924.JPG"
+   }
   },
   {
    "id": "eltham-palace",
@@ -295,7 +343,13 @@
    "lat": 51.4471,
    "lng": 0.04859,
    "note": "An Art Deco mansion of the 1930s grafted onto a medieval great hall. The circular entrance hall is pure Hollywood.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Eltham%20Palace%2C%20Court%20Yard%2C%20SE9%205QE%2C%20London"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Eltham%20Palace%2C%20Court%20Yard%2C%20SE9%205QE%2C%20London",
+   "photo": {
+    "file": "Eltham_Palace-8242930494.jpg",
+    "by": "Duncan",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eltham_Palace-8242930494.jpg"
+   }
   },
   {
    "id": "trellick-tower",
@@ -306,7 +360,13 @@
    "lat": 51.52381,
    "lng": -0.20586,
    "note": "Goldfinger's brutalist tower with its detached lift core and sky bridges. Best seen from Golborne Road.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Trellick%20Tower%2C%20Golborne%20Road%2C%20W10%205PA%2C%20London"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Trellick%20Tower%2C%20Golborne%20Road%2C%20W10%205PA%2C%20London",
+   "photo": {
+    "file": "Trellick_Tower_front_view_(colour_brightness_adjust).jpg",
+    "by": "Ethan Nunn",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Trellick_Tower_front_view_%28colour_brightness_adjust%29.jpg"
+   }
   },
   {
    "id": "alexandra-road",
@@ -317,7 +377,13 @@
    "lat": 51.53953,
    "lng": -0.18358,
    "note": "A curving street of stepped concrete terraces from the 1970s, quietly utopian. Walk Rowley Way end to end.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Alexandra%20Road%20Estate%2C%20Rowley%20Way%2C%20NW8%200SN%2C%20London"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Alexandra%20Road%20Estate%2C%20Rowley%20Way%2C%20NW8%200SN%2C%20London",
+   "photo": {
+    "file": "Alexandra_Road_Estate.jpg",
+    "by": "Stephen Richards",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexandra_Road_Estate.jpg"
+   }
   },
   {
    "id": "lloyds-building",
@@ -328,7 +394,13 @@
    "lat": 51.51296,
    "lng": -0.08241,
    "note": "Rogers's machine for insurance: lifts, ducts and stairs on the outside, in stainless steel. Look from Leadenhall Market.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Lloyd%27s%20Building%2C%201%20Lime%20Street%2C%20EC3M%207HA%2C%20London"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Lloyd%27s%20Building%2C%201%20Lime%20Street%2C%20EC3M%207HA%2C%20London",
+   "photo": {
+    "file": "Lloyds_building_taken_2011.jpg",
+    "by": "Stephen Richards",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lloyds_building_taken_2011.jpg"
+   }
   },
   {
    "id": "postmans-park",
@@ -339,7 +411,13 @@
    "lat": 51.51683,
    "lng": -0.09743,
    "note": "A small garden with Watts's wall of glazed tiles remembering ordinary people who died saving others. Deeply moving.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Postman%27s%20Park%2C%20King%20Edward%20Street%2C%20EC1A%207BT%2C%20London"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Postman%27s%20Park%2C%20King%20Edward%20Street%2C%20EC1A%207BT%2C%20London",
+   "photo": {
+    "file": "Postman's_Park_and_the_Wall_of_Heroes.JPG",
+    "by": "Iridescent",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Postman%27s_Park_and_the_Wall_of_Heroes.JPG"
+   }
   },
   {
    "id": "kew",
@@ -350,7 +428,13 @@
    "lat": 51.48329,
    "lng": -0.29309,
    "note": "The Victorian Palm House and the restored Temperate House, two of the great glasshouses. Give it a whole day.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Kew%20Gardens%2C%20Kew%2C%20TW9%203AE%2C%20London"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Kew%20Gardens%2C%20Kew%2C%20TW9%203AE%2C%20London",
+   "photo": {
+    "file": "Kew_Gardens_Palm_House,_London_-_July_2009.jpg",
+    "by": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kew_Gardens_Palm_House%2C_London_-_July_2009.jpg"
+   }
   },
   {
    "id": "columbia-road",
@@ -361,7 +445,13 @@
    "lat": 51.52922,
    "lng": -0.06962,
    "note": "A Sunday-only flower market on a street of small shops. Come at the end, when the sellers cut their prices.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Columbia%20Road%20Flower%20Market%2C%20Columbia%20Road%2C%20E2%207RG%2C%20London"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Columbia%20Road%20Flower%20Market%2C%20Columbia%20Road%2C%20E2%207RG%2C%20London",
+   "photo": {
+    "file": "Columbia_Road_Flower_Market_2022.jpg",
+    "by": "SunDawn",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Columbia_Road_Flower_Market_2022.jpg"
+   }
   },
   {
    "id": "st-john",
@@ -394,7 +484,13 @@
    "lat": 51.51383,
    "lng": -0.14016,
    "note": "A mock-Tudor store built from the timbers of two old warships, galleries round a timbered atrium. Prints, haberdashery and the scent hall.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Liberty%2C%20Regent%20Street%2C%20W1B%205AH%2C%20London"
+   "maps": "https://www.google.com/maps/search/?api=1&query=Liberty%2C%20Regent%20Street%2C%20W1B%205AH%2C%20London",
+   "photo": {
+    "file": "Liberty_department_store_London.jpg",
+    "by": "Luis Villa del Campo",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Liberty_department_store_London.jpg"
+   }
   },
   {
    "id": "connaught-bar",
@@ -405,7 +501,13 @@
    "lat": 51.51018,
    "lng": -0.15022,
    "note": "A sleek, silvered Mayfair bar where martinis are mixed at a trolley by your table. Formal and worth it.",
-   "maps": "https://www.google.com/maps/search/?api=1&query=The%20Connaught%20Bar%2C%20Carlos%20Place%2C%20W1K%202AL%2C%20London"
+   "maps": "https://www.google.com/maps/search/?api=1&query=The%20Connaught%20Bar%2C%20Carlos%20Place%2C%20W1K%202AL%2C%20London",
+   "photo": {
+    "file": "The_Connaught_1.jpg",
+    "by": "Soham Banerjee",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Connaught_1.jpg"
+   }
   }
  ],
  "version": "talisman-0.4",

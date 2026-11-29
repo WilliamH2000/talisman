@@ -357,3 +357,10 @@ body.no-map .fab,body.no-map .handle-zone{display:none}
 .opening.photo .foot{color:rgba(255,255,255,.4)}
 .opening.photo .open-mark{box-shadow:0 14px 34px rgba(0,0,0,.4)}
 .opening.photo .city-card{box-shadow:0 12px 30px rgba(0,0,0,.35)}
+/* hero text must win over the older #detail rules */
+#detail .hero h2{font-size:clamp(40px,11vw,60px);margin:8px 0 0;line-height:.98}
+#detail .hero.has-photo h2{color:#fff}
+#detail .hero.has-photo .kicker{color:rgba(255,255,255,.85)}
+#detail .hero.no-photo h2{color:var(--ink)}
+#detail .hero.no-photo .kicker{color:var(--mute)}
+#detail .hero .kicker{padding-right:0}

@@ -1,5 +1,11 @@
 # Talisman changelog
 
+## 0.9 — 29 Nov 2026
+- **Hand-drawn sketches** for places without a photo: 15 faint pencil drawings (church, tower, colonnade, palazzo, arcade, tree, cemetery, viewpoint, book, cup, place setting, glass, awning, bed, frame), each doubled and given a slight hand-made wobble with an SVG displacement filter.
+- Each place gets the sketch that represents it, chosen from its name (e.g. churches, towers, gardens, markets, viewpoints) and falling back to its category.
+- Shown in list thumbnails, the nearby carousel, and as a soft hero at the top of the place page, where it draws itself in.
+- Stress suite 14/14.
+
 ## 0.8 — 29 Nov 2026
 Reference points: Apple Maps place cards (circular action row), Airbnb (image-led cards and carousels), editorial city guides (photographic covers).
 - **Logo:** reduced to a single needle on black, blue to the north. Nothing else.

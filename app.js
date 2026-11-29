@@ -306,7 +306,7 @@
       const k = key(p.id);
       const li = el('li', 'item' + (state.visited.has(k) ? ' visited' : '') + (state.saved.has(k) ? ' saved' : ''));
       li.tabIndex = 0;
-      li.innerHTML = `${p.photo ? `<span class="thumb"><img src="${photoUrl(p, 160)}" alt="" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></span>` : `<span class="glyph">${glyph(p.category)}</span>`}
+      li.innerHTML = `${p.photo ? `<span class="thumb"><img src="${photoUrl(p, 160)}" alt="" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></span>` : `<span class="thumb sk">${sketch(p)}</span>`}
         <div><h3>${esc(p.name)}</h3>
         <div class="meta">${esc(p.category)} · ${esc(p.area)}${state.visited.has(k) ? ' · visited' : state.saved.has(k) ? ' · <span class="saved-tag">saved</span>' : ''}</div></div>
         <span class="dist">${state.me && p._d != null && p._d < 100000 ? fmtDist(p._d).replace(' · ', '<br>') : ''}</span>`;
@@ -335,6 +335,49 @@
     qT = setTimeout(() => { state.q = e.target.value.trim(); renderList(); refreshMarkers(); }, 120);
   });
 
+
+  // ---------- hand-drawn sketches for places without a photo ----------
+  const SKETCH = {
+    columns: 'M10 18 32 8l22 10M10 18h44M14 22v16M22 22v16M30 22v16M38 22v16M46 22v16M50 22v16M8 42h48M10 38h44',
+    church: 'M10 44V26l12-10 12 10v18M34 44V18l6-6 6 6v26M40 12V6M37.5 8h5M18 44v-8a4 4 0 0 1 8 0v8M6 44h48',
+    tower: 'M26 44V14l6-8 6 8v30M23 44h18M29 20h6M29 28h6M29 36h6M10 44h44',
+    house: 'M8 22 32 9l24 13M12 20v24h40V20M18 27h6v6h-6zM40 27h6v6h-6zM28 44V32h8v12M6 44h52',
+    arch: 'M8 44V22a24 18 0 0 1 48 0v22M16 44V24a16 12 0 0 1 32 0v20M24 12v4M32 6v6M40 12v4M4 44h56',
+    tree: 'M32 44V27M32 31l-6-5M32 35l7-6M18 22c-4-10 8-17 14-11 4-8 18-4 16 6 8 2 6 14-4 13-4 6-14 6-18 0-8 2-12-3-8-8zM12 44h40',
+    cemetery: 'M18 44V22c0-7 3-13 3-13s3 6 3 13v22M34 44V32a6 6 0 0 1 12 0v12M40 34v7M37.5 36.5h5M8 44h46',
+    view: 'M6 42l14-18 8 9 10-15 20 24zM46 12a4 4 0 1 0 .1 0M4 42h56',
+    book: 'M8 14c8-3 16-3 24 2 8-5 16-5 24-2v28c-8-3-16-3-24 2-8-5-16-5-24-2zM32 16v28M14 20c4-1 8-1 12 1M38 21c4-2 8-2 12-1',
+    cup: 'M14 22h28v8a14 14 0 0 1-28 0zM42 24h4a5 5 0 0 1 0 10h-5M10 44h40M23 16c-2-3 2-5 0-8M30 16c-2-3 2-5 0-8',
+    plate: 'M18 30a14 14 0 1 0 28 0a14 14 0 1 0-28 0M24 30a8 8 0 1 0 16 0a8 8 0 1 0-16 0M9 12v32M6 12v7a3 3 0 0 0 6 0v-7M55 44V12c-4 3-5 10-5 16h5',
+    glass: 'M18 10h28L32 27zM32 27v15M24 43h16M38 16l9-9M47 7a2 2 0 1 0 .1 0',
+    awning: 'M8 18h48l-4-8H12zM8 18c0 4 6 4 6 0 0 4 6 4 6 0 0 4 6 4 6 0 0 4 6 4 6 0 0 4 6 4 6 0 0 4 6 4 6 0 0 4 6 4 6 0 0 4 6 4 6 0M12 22v22h40V22M26 44V30h12v14',
+    bed: 'M8 36h48M8 26v18M56 33v11M8 31h18v-7h22a8 8 0 0 1 8 8M13 25a4 4 0 1 0 8 0a4 4 0 1 0-8 0',
+    frame: 'M12 9h40v30H12zM16 13h32v22H16zM20 31l8-9 6 6 4-4 6 7M40 18a2 2 0 1 0 .1 0M22 44h20M32 39v5'
+  };
+  const SK_RULES = [
+    [/miradouro|viewpoint|bunkers|teufelsberg|tempelhofer|keyhole|cavalieri|lakes/i, 'view'],
+    [/cimitero|cemetery|friedhof|kirkeg/i, 'cemetery'],
+    [/torre|tower|turm|rundetaarn|riesenrad|velasca/i, 'tower'],
+    [/church|kirche|kirke|basilica|chapel|chapelle|igreja|kerk|cathedral|duomo|panteão|pantheon|tempietto|sant[aeo]?\b|^san |^st[ .]|sainte|santa maria|marmorkirken|ossa|carmo/i, 'church'],
+    [/library|biblioteca|bibliothek|bnf|salle ovale|prunksaal/i, 'book'],
+    [/station|gare|bahnhof|galerie vivienne|galleria vittorio|aqueduct|aqueduto|passage|mãe d|cisternerne|reservoir/i, 'arch'],
+    [/garden|jardin|jardim|giardino|park|parc|parco|\bhave\b|hortus|orto|botanic|palmenhaus|palm house|villa doria|vondel|westergas|kastellet|darsena|coulée/i, 'tree'],
+    [/market|mercato|mercat|markthalle|boqueria|naschmarkt|torvehallerne|encants|feira|noordermarkt|columbia/i, 'awning'],
+    [/villa|palazzo|palais|palace|palau|hôtel de|casa|maison|huis|haus|hof\b|house|siedlung|allee|viertel|estate|flats|isokon|corbusier/i, 'house'],
+    [/museum|musée|museo|museu|galerie|galleria|gallery|fondation|fondazione|fundació|fundação|foundation|kunst|tate|academy|glyptotek|smk|stedelijk|foam|eye|nemo|hangar|maxxi|macba|cccb/i, 'columns']
+  ];
+  const CAT_SK = { Café: 'cup', Food: 'plate', Bar: 'glass', Books: 'book', Shop: 'awning', Hotel: 'bed', Garden: 'tree', Art: 'frame', Architecture: 'columns' };
+  function sketchKind(p) {
+    if (['Café', 'Food', 'Bar', 'Books', 'Shop', 'Hotel'].includes(p.category)) return CAT_SK[p.category];
+    for (const [re, k] of SK_RULES) if (re.test(p.name)) return k;
+    return CAT_SK[p.category] || 'frame';
+  }
+  function sketch(p, cls = '') {
+    const d = SKETCH[sketchKind(p)];
+    return `<svg class="sketch ${cls}" viewBox="0 0 64 50" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <g filter="url(#rough)"><path d="${d}" class="sk1"/><path d="${d}" class="sk2" transform="translate(.8 .6) rotate(.7 32 25)"/></g></svg>`;
+  }
+
   // ---------- photos (Wikimedia Commons, openly licensed) ----------
   const photoUrl = (p, w) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(p.photo.file)}?width=${w}`;
   const mapsUrl = p => p.maps || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name + ', ' + (state.cities.get(state.slug)?.city || ''))}`;
@@ -357,7 +400,7 @@
     $('#backLabel').textContent = state.cities.get(state.slug)?.city || 'All places';
     const isSaved = state.saved.has(k), isVisited = state.visited.has(k);
     const fig = p.photo ? `<figure class="photo"><img src="${photoUrl(p, 1000)}" alt="${esc(p.name)}" loading="eager" onload="this.closest('figure').classList.add('loaded')" onerror="this.closest('figure').remove()">
-        <figcaption><a href="${p.photo.source}" target="_blank" rel="noopener">${esc(p.photo.by)}</a> · ${esc(p.photo.license)}</figcaption></figure>` : '';
+        <figcaption><a href="${p.photo.source}" target="_blank" rel="noopener">${esc(p.photo.by)}</a> · ${esc(p.photo.license)}</figcaption></figure>` : `<figure class="photo sketch-hero loaded">${sketch(p, 'big')}</figure>`;
     const dist = state.me && p._d < 100000 ? `<span class="dot-sep">·</span>${fmtDist(p._d)}` : '';
     $('#detail').innerHTML = `${fig}<div class="dbody">
       <div class="kicker">${esc(p.category)} <span class="dot-sep">·</span> ${esc(p.area)}</div>
@@ -400,7 +443,7 @@
     const rail = el('div', 'near-rail');
     for (const { x, d } of near) {
       const c = el('button', 'near-card');
-      c.innerHTML = `<span class="nc-img">${x.photo ? `<img src="${photoUrl(x, 400)}" alt="" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">` : `<span class="nc-mono">${esc((x.name.replace(/^(the|la|le|les|il|el|de|het|der|die|das)\s+/i, '').match(/[A-Za-zÀ-ÿ0-9]/) || ['·'])[0].toUpperCase())}</span><span class="nc-glyph">${glyph(x.category)}</span>`}</span>
+      c.innerHTML = `<span class="nc-img">${x.photo ? `<img src="${photoUrl(x, 400)}" alt="" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">` : `<span class="nc-sk">${sketch(x)}</span>`}</span>
         <span class="nc-name">${esc(x.name)}</span><span class="nc-meta">${esc(x.category)} · ${fmtDist(d).split(' · ')[1] || fmtDist(d)}</span>`;
       c.onclick = () => openPlace(x.id);
       rail.appendChild(c);

@@ -119,37 +119,79 @@
     }
   }
   map.on('style.load', restyle);
-  // smaller seals when zoomed out, so dense centres don't pile up
-  const zoomClass = () => document.body.classList.toggle('far', map.getZoom() < 13.6);
-  if (!NOMAP) { map.on('zoomend', zoomClass); map.on('load', zoomClass); }
+
   map.on('error', e => console.warn('map', e && e.error && e.error.message));
 
-  function sealEl(p) {
-    const d = el('div', 'seal'); d.innerHTML = glyph(p.category);
-    d.setAttribute('role', 'button'); d.setAttribute('aria-label', p.name); d.tabIndex = 0;
-    d.addEventListener('click', e => { e.stopPropagation(); openPlace(p.id); });
-    d.addEventListener('keydown', e => { if (e.key === 'Enter') openPlace(p.id); });
-    return d;
+  // ---------- pins: drawn by the map itself (GPU), so they move in lockstep with it ----------
+  const PIN = { size: 30, ratio: 3 };   // CSS px, drawn at 3x for sharp Retina pins
+  let pinsReady = false, lastFeatures = [];
+  window.__talismanPins = () => lastFeatures.length;   // test hook
+  function svgImage(svg) {
+    return new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg); });
   }
-  function clearMarkers() { for (const m of state.markers.values()) m.remove(); state.markers.clear(); }
-  function refreshMarkers() {
-    if (NOMAP) return;
-    const visible = new Set(filtered().map(p => p.id));
-    for (const p of state.places) {
-      let m = state.markers.get(p.id);
-      if (!m) {
-        m = new maplibregl.Marker({ element: sealEl(p), anchor: 'center' }).setLngLat([p.lng, p.lat]).addTo(map);
-        m.getElement().setAttribute('aria-label', p.name);   // MapLibre otherwise says "Map marker"
-        state.markers.set(p.id, m);
+  async function sealImage(cat, v) {
+    const s = PIN.size * PIN.ratio, c = s / 2, r = c - 5 * PIN.ratio / 2;
+    const ink = '#111214', blue = '#2347D6';
+    const fill = v === 'a' ? blue : '#FFFFFF', ring = v === 'a' ? '#FFFFFF' : v === 's' ? blue : ink, g = v === 'a' ? '#FFFFFF' : v === 's' ? blue : ink;
+    const ringW = (v === 's' ? 2 : 1.4) * PIN.ratio;
+    const gl = (GLYPH[cat] || '<circle cx="6" cy="6" r="1.4" fill="currentColor" />').replace(/currentColor/g, g);
+    const gs = 13 * PIN.ratio, go = c - gs / 2;
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${s}" height="${s}">
+      <circle cx="${c}" cy="${c + PIN.ratio}" r="${r}" fill="rgba(17,18,20,.16)"/>
+      <circle cx="${c}" cy="${c}" r="${r}" fill="#fff"/>
+      <circle cx="${c}" cy="${c}" r="${r - 3 * PIN.ratio}" fill="${fill}" stroke="${ring}" stroke-width="${ringW}"/>
+      <svg x="${go}" y="${go}" width="${gs}" height="${gs}" viewBox="0 0 12 12" fill="none" stroke="${g}" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">${gl}</svg></svg>`;
+    return svgImage(svg);
+  }
+  async function setupPins() {
+    const cats = [...Object.keys(GLYPH), 'Other'];
+    await Promise.all(cats.flatMap(cat => ['n', 's', 'a'].map(async v => {
+      const id = `seal-${cat}-${v}`;
+      if (!map.hasImage(id)) map.addImage(id, await sealImage(cat, v), { pixelRatio: PIN.ratio });
+    })));
+    map.addSource('pins', { type: 'geojson', data: { type: 'FeatureCollection', features: lastFeatures } });
+    map.addSource('me', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+    map.addLayer({ id: 'me-halo', type: 'circle', source: 'me', paint: { 'circle-radius': 15, 'circle-color': 'rgba(35,71,214,.16)' } });
+    map.addLayer({ id: 'me-dot', type: 'circle', source: 'me', paint: { 'circle-radius': 7, 'circle-color': '#2347D6', 'circle-stroke-width': 3, 'circle-stroke-color': '#fff' } });
+    const active = ['==', ['get', 'v'], 'a'];
+    map.addLayer({
+      id: 'pins', type: 'symbol', source: 'pins',
+      layout: {
+        'icon-image': ['concat', 'seal-', ['get', 'cat'], '-', ['get', 'v']],
+        'icon-size': ['interpolate', ['linear'], ['zoom'], 11, ['case', active, 1.05, 0.62], 13.5, ['case', active, 1.1, 0.78], 15, ['case', active, 1.2, 1]],
+        'icon-allow-overlap': true, 'icon-ignore-placement': true,
+        'symbol-sort-key': ['get', 'z'], 'symbol-z-order': 'auto',
+        'text-field': ['case', active, ['get', 'name'], ''],
+        'text-font': ['Noto Sans Regular'], 'text-size': 13, 'text-offset': [0, 1.55], 'text-anchor': 'top',
+        'text-allow-overlap': true, 'text-max-width': 12
+      },
+      paint: {
+        'icon-opacity': ['case', ['==', ['get', 'dim'], 1], 0.28, ['==', ['get', 'vis'], 1], 0.55, 1],
+        'text-color': '#111214', 'text-halo-color': '#FFFFFF', 'text-halo-width': 1.6
       }
-      const e = m.getElement().firstElementChild ? m.getElement() : m.getElement();
-      const k = key(p.id);
-      e.classList.toggle('saved', state.saved.has(k));
-      e.classList.toggle('visited', state.visited.has(k));
-      e.classList.toggle('active', state.selected === p.id);
-      e.classList.toggle('dim', !visible.has(p.id) && state.selected !== p.id);
-      e.style.zIndex = state.selected === p.id ? 3 : visible.has(p.id) ? 2 : 1;
-    }
+    });
+    map.on('click', 'pins', e => { const f = e.features && e.features[0]; if (f) openPlace(f.properties.id); });
+    map.on('mouseenter', 'pins', () => { map.getCanvas().style.cursor = 'pointer'; });
+    map.on('mouseleave', 'pins', () => { map.getCanvas().style.cursor = ''; });
+    pinsReady = true;
+    refreshMarkers(); updateMe();
+  }
+  if (!NOMAP) map.on('load', () => setupPins().catch(e => console.warn('pins', e)));
+  function clearMarkers() {}
+  function refreshMarkers() {
+    const visible = new Set(filtered().map(p => p.id));
+    lastFeatures = state.places.map(p => {
+      const k = key(p.id), act = state.selected === p.id;
+      const cat = GLYPH[p.category] ? p.category : 'Other';
+      return { type: 'Feature', geometry: { type: 'Point', coordinates: [p.lng, p.lat] },
+        properties: { id: p.id, name: p.name, cat, v: act ? 'a' : state.saved.has(k) ? 's' : 'n',
+          vis: state.visited.has(k) ? 1 : 0, dim: (!visible.has(p.id) && !act) ? 1 : 0, z: act ? 3 : visible.has(p.id) ? 2 : 1 } };
+    });
+    if (!NOMAP && pinsReady) map.getSource('pins').setData({ type: 'FeatureCollection', features: lastFeatures });
+  }
+  function updateMe() {
+    if (NOMAP || !pinsReady || !state.me) return;
+    map.getSource('me').setData({ type: 'FeatureCollection', features: [{ type: 'Feature', geometry: { type: 'Point', coordinates: [state.me[1], state.me[0]] }, properties: {} }] });
   }
 
   function sheetCover() {
@@ -214,7 +256,10 @@
   })();
   $('#listView').addEventListener('touchmove', () => { if (sheet.dataset.state === 'peek') setSheet('half'); }, { passive: true });
   $('#searchInput').addEventListener('focus', () => setSheet('full'));
-  map.on('click', () => { if (state.selected) closePlace(); else if (sheet.dataset.state !== 'peek') setSheet('peek'); });
+  map.on('click', e => {
+    if (pinsReady && map.queryRenderedFeatures(e.point, { layers: ['pins'] }).length) return;
+    if (state.selected) closePlace(); else if (sheet.dataset.state !== 'peek') setSheet('peek');
+  });
 
   // ---------- list ----------
   function matches(p, q) {
@@ -435,10 +480,7 @@
   async function onPos(pos) {
     const first = !state.me;
     state.me = [pos.coords.latitude, pos.coords.longitude];
-    if (NOMAP) {} else if (!state.meMarker) {
-      const d = el('div', 'me');
-      state.meMarker = new maplibregl.Marker({ element: d }).setLngLat([state.me[1], state.me[0]]).addTo(map);
-    } else state.meMarker.setLngLat([state.me[1], state.me[0]]);
+    updateMe();
     $('#locateBtn').classList.add('on');
     if (!state.index) return;
     if (first && state.followMe) { state.followMe = false; if (await followMe()) return; }

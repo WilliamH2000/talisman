@@ -49,7 +49,7 @@ async def main():
             await pg.evaluate("document.querySelector('#cityBtn').click()")
             await pg.evaluate(f"[...document.querySelectorAll('#cityList button')].find(b=>b.textContent.includes('{n}')).click()")
         await pg.wait_for_timeout(2000)
-        label = await pg.text_content('#cityLabel'); items = await pg.locator('#list li').count(); seals = await pg.locator('.seal').count()
+        label = await pg.text_content('#cityLabel'); items = await pg.locator('#list li').count(); seals = await pg.evaluate('window.__talismanPins()')
         rec('rapid city switching ends consistent', label=='Berlin' and items==30 and seals==30 and not errs, f'label={label} items={items} seals={seals}')
         # H hostile search
         await pg.fill('#searchInput', '<img src=x onerror=alert(1)> (.*+?[ \\'); await pg.wait_for_timeout(400)

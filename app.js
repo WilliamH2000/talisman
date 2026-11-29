@@ -400,7 +400,7 @@
     const rail = el('div', 'near-rail');
     for (const { x, d } of near) {
       const c = el('button', 'near-card');
-      c.innerHTML = `<span class="nc-img">${x.photo ? `<img src="${photoUrl(x, 400)}" alt="" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">` : glyph(x.category)}</span>
+      c.innerHTML = `<span class="nc-img">${x.photo ? `<img src="${photoUrl(x, 400)}" alt="" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">` : `<span class="nc-mono">${esc((x.name.replace(/^(the|la|le|les|il|el|de|het|der|die|das)\s+/i, '').match(/[A-Za-zÀ-ÿ0-9]/) || ['·'])[0].toUpperCase())}</span><span class="nc-glyph">${glyph(x.category)}</span>`}</span>
         <span class="nc-name">${esc(x.name)}</span><span class="nc-meta">${esc(x.category)} · ${fmtDist(d).split(' · ')[1] || fmtDist(d)}</span>`;
       c.onclick = () => openPlace(x.id);
       rail.appendChild(c);

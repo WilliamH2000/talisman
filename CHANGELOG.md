@@ -1,5 +1,14 @@
 # Talisman changelog
 
+## 0.8 — 29 Nov 2026
+Reference points: Apple Maps place cards (circular action row), Airbnb (image-led cards and carousels), editorial city guides (photographic covers).
+- **Logo:** reduced to a single needle on black, blue to the north. Nothing else.
+- **City cards** are now full-bleed photographs (Wikimedia Commons, credited on the card) with the city name set in serif over a soft shade.
+- **Places sheet** opens with an editorial city title.
+- **Place pages:** edge-to-edge rounded photo with the credit laid over it, larger title, the note set as a serif pull quote, and a circular action row: Walk, Save, Been, Share (native share sheet, or copies the link) and Maps.
+- **Nearby, on foot** is now a swipeable carousel of six picture cards; places without a photo get a typographic tile (large serif initial) instead of an empty grey square.
+- Stress suite 14/14; verified live with no page errors.
+
 ## 0.7 — 29 Nov 2026
 - **New logo:** a black tile with one thin white ring crossed by a single needle, blue to the north. A compass reduced to one gesture.
 - **Motion:** opening screen settles in a staggered sequence; city lists cascade in; place pages slide in from the right and the list slides back; the city name crossfades when it changes.

@@ -1,0 +1,33 @@
+# Talisman changelog
+
+## 0.5 — 29 Nov 2026
+**Design**
+- New palette: grey and white ground, near-black text, a single refined blue for actions and selection.
+- Type: Instrument Serif for names and headings, Inter for interface text.
+- Frosted-glass header and locate button, segmented Atlas/Saved control, filled chips (black when active), larger rounded cards and pill buttons.
+- Map recoloured to cool greys with white streets; seals in white with black rings, blue when selected; seals shrink when zoomed out so dense centres stay legible.
+- New app icon: black tile, white bezel, blue north needle.
+
+**Robustness (found by stress testing, see `tools/stress_test.py`)**
+- Malformed share links no longer crash the app (URI decoding is now safe).
+- A city file that fails to load shows a message and keeps you where you were, instead of leaving an empty map.
+- Rapid city switching can no longer leave a half-loaded city (the last tap wins).
+- On wide screens the city cards no longer overflow off the left edge.
+- If the map cannot start (no WebGL, blocked script) the guide falls back to a full-screen list.
+- Returning from a place keeps your place in the list; Escape closes dialogs and places.
+- Map markers are announced by place name to screen readers (MapLibre had labelled them all "Map marker").
+- Respects "reduce motion".
+
+Stress suite: 14/14 passing (storage blocked, index 500, broken city, malformed links, location denied, rapid switching, hostile search input, rapid open/close, 320px and 1440px overflow, no WebGL, offline reload, broken photo).
+
+## 0.4 — 26 Nov 2026
+- 202 new places (313 total, 30–34 per city); city overview frames the centre.
+
+## 0.3 — 26 Nov 2026
+- Milan, Vienna, Barcelona, Berlin, Amsterdam; NAMI Hi-Fi; Wikimedia Commons photos with credits; Google Maps link on every place.
+
+## 0.2 — 26 Nov 2026
+- London, Rome, Lisbon, Copenhagen; vector map; compass-seal icon; city picker, search, nearby-on-foot.
+
+## 0.1 — 17 Nov 2026
+- First Paris beta as an installable PWA.

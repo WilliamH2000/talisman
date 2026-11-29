@@ -26,6 +26,7 @@
   const $ = s => document.querySelector(s);
   const el = (tag, cls, html) => { const n = document.createElement(tag); if (cls) n.className = cls; if (html != null) n.innerHTML = html; return n; };
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const safeDecode = h => { try { return decodeURIComponent(h); } catch { return ''; } };
   const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   const standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
   const wide = () => window.matchMedia('(min-width:900px)').matches;
@@ -71,23 +72,27 @@
   };
 
   // ---------- map (vector, crisp at any zoom) ----------
-  const map = new maplibregl.Map({
+  // If the map can't start (no WebGL, old device, script blocked) the guide still works as a list
+  let NOMAP = false;
+  const noop = new Proxy(function () {}, { get: (t, k) => k === 'then' ? undefined : noop, apply: () => noop });
+  let map;
+  try { if (typeof maplibregl === 'undefined') throw new Error('no maplibre'); map = new maplibregl.Map({
     container: 'map',
     style: 'https://tiles.openfreemap.org/styles/positron',
     center: [2.34, 48.8566], zoom: 12.5, minZoom: 3, maxZoom: 19,
     attributionControl: false, dragRotate: false, pitchWithRotate: false, touchPitch: false,
     fadeDuration: 150
-  });
+  }); } catch (e) { NOMAP = true; map = noop; document.body.classList.add('no-map'); console.warn('Map unavailable:', e && e.message); }
   map.touchZoomRotate.disableRotation();
-  map.addControl(new maplibregl.AttributionControl({ compact: true }), 'bottom-right');
+  if (!NOMAP) map.addControl(new maplibregl.AttributionControl({ compact: true }), 'bottom-right');
   // keep the credit folded into its (i) button so it never covers the map
   const foldAttrib = () => document.querySelectorAll('.maplibregl-ctrl-attrib').forEach(a => a.classList.remove('maplibregl-compact-show'));
   map.on('load', foldAttrib); map.once('idle', foldAttrib);
 
   // Recolour the base style to the Talisman palette
   function restyle() {
-    const C = { bg: '#F4EFE6', water: '#D6DBD8', waterLine: '#C3CCCA', park: '#E4E3D1', wood: '#DFDFCB', building: '#E8E0D0',
-      road: '#FFFDF8', roadCase: '#E0D7C6', rail: '#D3CAB8', boundary: '#C9BFA9', text: '#6B665C', label: '#1B2A41', halo: '#F4EFE6' };
+    const C = { bg: '#F3F3F1', water: '#DCE1E6', waterLine: '#CDD4DB', park: '#E7E9E4', wood: '#E2E5DF', building: '#E9E9E6',
+      road: '#FFFFFF', roadCase: '#DFDFDB', rail: '#D4D4D0', boundary: '#C8C8C4', text: '#6E7076', label: '#111214', halo: '#F3F3F1' };
     const set = (id, prop, v) => { try { map.setPaintProperty(id, prop, v); } catch {} };
     for (const l of map.getStyle().layers) {
       const id = l.id.toLowerCase(), src = (l['source-layer'] || '').toLowerCase();
@@ -96,7 +101,7 @@
         if (src === 'water' || id.includes('water')) set(l.id, 'fill-color', C.water);
         else if (/park|grass|garden|cemetery|pitch/.test(id) || src === 'park') set(l.id, 'fill-color', C.park);
         else if (/wood|forest|landcover/.test(id)) set(l.id, 'fill-color', C.wood);
-        else if (src === 'building' || id.includes('building')) { set(l.id, 'fill-color', C.building); set(l.id, 'fill-outline-color', '#DDD3C0'); }
+        else if (src === 'building' || id.includes('building')) { set(l.id, 'fill-color', C.building); set(l.id, 'fill-outline-color', '#DEDEDA'); }
         else if (src === 'landuse' || id.includes('landuse') || id.includes('residential')) set(l.id, 'fill-color', C.bg);
       } else if (l.type === 'line') {
         if (src === 'waterway' || id.includes('water')) set(l.id, 'line-color', C.waterLine);
@@ -125,6 +130,7 @@
   }
   function clearMarkers() { for (const m of state.markers.values()) m.remove(); state.markers.clear(); }
   function refreshMarkers() {
+    if (NOMAP) return;
     const visible = new Set(filtered().map(p => p.id));
     for (const p of state.places) {
       let m = state.markers.get(p.id);
@@ -158,6 +164,7 @@
       const core = list.filter(p => haversine(ctr, [p.lat, p.lng]) < 9000);
       if (core.length >= Math.min(3, list.length)) list = core;
     }
+    if (NOMAP) return;
     const b = new maplibregl.LngLatBounds();
     list.forEach(p => b.extend([p.lng, p.lat]));
     map.fitBounds(b, { padding: padding(), maxZoom: 15, duration: animate ? 700 : 0 });
@@ -284,6 +291,7 @@
     state.selected = id;
     const k = key(id);
     if (!fromHash) history.replaceState(null, '', '#' + state.slug + '-' + id);
+    if (!state.selected || $('#detailView').classList.contains('hidden')) listScroll = $('#listView').scrollTop;
     $('#listView').classList.add('hidden'); $('#detailView').classList.remove('hidden');
     $('#backLabel').textContent = state.cities.get(state.slug)?.city || 'All places';
     const isSaved = state.saved.has(k), isVisited = state.visited.has(k);
@@ -334,12 +342,19 @@
     refreshMarkers();
     setTimeout(() => focusOn([p.lng, p.lat]), 340);
   }
+  let listScroll = 0;
   function closePlace() {
     state.selected = null;
     if (location.hash) history.replaceState(null, '', location.pathname + location.search);
     $('#detailView').classList.add('hidden'); $('#listView').classList.remove('hidden');
     renderAll();
+    $('#listView').scrollTop = listScroll;
   }
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    const open = [...document.querySelectorAll('.dialog')].find(d => !d.classList.contains('hidden'));
+    if (open) open.classList.add('hidden'); else if (state.selected) closePlace();
+  });
   function toggle(kind, id) {
     const set = state[kind], k = key(id);
     set.has(k) ? set.delete(k) : set.add(k);
@@ -374,6 +389,14 @@
     renderAll();
     if (fit) fitAll(false);
   }
+  // never leave the app half-switched if a city file fails to load
+  let switchToken = 0;
+  async function trySetCity(slug, opts) {
+    const my = ++switchToken;
+    try { await loadCity(slug); } catch { toast(`Couldn\u2019t load ${state.cities.get(slug)?.city || 'that city'}. Check your connection.`, 3200); return false; }
+    if (my !== switchToken) return false;   // a newer tap won
+    await setCity(slug, opts); return true;
+  }
   function renderCityPickers() {
     const rail = $('#cityRail'); rail.innerHTML = '';
     const list = $('#cityList'); list.innerHTML = '';
@@ -382,11 +405,11 @@
       card.setAttribute('role', 'listitem');
       card.innerHTML = `${SEAL}<div class="ctry">${esc(c.country)}</div><h2>${esc(c.city)}</h2><div class="cnt">${c.count} places</div>
         <div class="open"><span>Open the guide</span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6" stroke="currentColor" stroke-width="1.3" fill="none"/></svg></div>`;
-      card.onclick = async () => { await setCity(c.slug, { fit: false }); enter(false); };
+      card.onclick = async () => { if (await trySetCity(c.slug, { fit: false })) enter(false); };
       rail.appendChild(card);
       const li = el('li');
       const b = el('button', c.slug === state.slug ? 'current' : '', `<span class="n">${esc(c.city)}</span><span class="m">${esc(c.country)} · ${c.count}</span>`);
-      b.onclick = async () => { $('#cityDialog').classList.add('hidden'); await setCity(c.slug); setSheet('peek'); };
+      b.onclick = async () => { $('#cityDialog').classList.add('hidden'); if (await trySetCity(c.slug)) setSheet('peek'); };
       li.appendChild(b); list.appendChild(li);
     }
   }
@@ -405,7 +428,7 @@
   async function onPos(pos) {
     const first = !state.me;
     state.me = [pos.coords.latitude, pos.coords.longitude];
-    if (!state.meMarker) {
+    if (NOMAP) {} else if (!state.meMarker) {
       const d = el('div', 'me');
       state.meMarker = new maplibregl.Marker({ element: d }).setLngLat([state.me[1], state.me[0]]).addTo(map);
     } else state.meMarker.setLngLat([state.me[1], state.me[0]]);
@@ -491,7 +514,7 @@
   $('#nearBtn').onclick = () => enter(true);
 
   window.addEventListener('hashchange', async () => {
-    const h = decodeURIComponent(location.hash.slice(1));
+    const h = safeDecode(location.hash.slice(1));
     const [slug, ...rest] = h.split('-'); const id = rest.join('-');
     if (slug && state.cities.has(slug)) { if (slug !== state.slug) await setCity(slug, { fit: false }); if (state.byId.has(id)) openPlace(id, { fromHash: true }); }
     else if (!h && state.selected) closePlace();
@@ -504,7 +527,7 @@
       state.index = await res.json();
       state.index.cities.forEach(c => state.cities.set(c.slug, c));
       $('#sourcesNote').textContent = 'Places researched with ' + state.index.sources.join(', ') + '. All notes written by Talisman. Photos from Wikimedia Commons, credited on each place.';
-      const h = decodeURIComponent(location.hash.slice(1));
+      const h = safeDecode(location.hash.slice(1));
       const [hs, ...rest] = h.split('-'); const hid = rest.join('-');
       const start = state.cities.has(hs) ? hs : state.slug;
       await setCity(start, { fit: true });

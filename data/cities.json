@@ -8,7 +8,14 @@
    "center": [
     48.8566,
     2.34
-   ]
+   ],
+   "cover": {
+    "file": "Le_musée_Rodin.jpg",
+    "by": "Dalbera",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_mus%C3%A9e_Rodin.jpg",
+    "place": "Musée Rodin"
+   }
   },
   {
    "slug": "london",
@@ -18,7 +25,14 @@
    "center": [
     51.5155,
     -0.12
-   ]
+   ],
+   "cover": {
+    "file": "St_Dunstan-in-the-East.jpg",
+    "by": "Elisa.rolle",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:St_Dunstan-in-the-East.jpg",
+    "place": "St Dunstan-in-the-East"
+   }
   },
   {
    "slug": "rome",
@@ -28,7 +42,14 @@
    "center": [
     41.897,
     12.48
-   ]
+   ],
+   "cover": {
+    "file": "Tempietto_di_San_Pietro_in_Montorio.jpg",
+    "by": "Labicanense",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tempietto_di_San_Pietro_in_Montorio.jpg",
+    "place": "Tempietto del Bramante"
+   }
   },
   {
    "slug": "lisbon",
@@ -38,7 +59,14 @@
    "center": [
     38.715,
     -9.145
-   ]
+   ],
+   "cover": {
+    "file": "Pavilhão_de_Portugal_4.JPG",
+    "by": "Paulo Juntas",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Pavilh%C3%A3o_de_Portugal_4.JPG",
+    "place": "Pavilhão de Portugal"
+   }
   },
   {
    "slug": "copenhagen",
@@ -48,7 +76,14 @@
    "center": [
     55.68,
     12.565
-   ]
+   ],
+   "cover": {
+    "file": "Det_Kongelige_Bibliotek_Copenhagen.jpg",
+    "by": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Det_Kongelige_Bibliotek_Copenhagen.jpg",
+    "place": "The Black Diamond"
+   }
   },
   {
    "slug": "milan",
@@ -58,7 +93,14 @@
    "center": [
     45.466,
     9.188
-   ]
+   ],
+   "cover": {
+    "file": "Villa_Necchi_Campiglio_20220818-174847.jpg",
+    "by": "Thomas Kowalski",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Villa_Necchi_Campiglio_20220818-174847.jpg",
+    "place": "Villa Necchi Campiglio"
+   }
   },
   {
    "slug": "vienna",
@@ -68,7 +110,14 @@
    "center": [
     48.205,
     16.37
-   ]
+   ],
+   "cover": {
+    "file": "Secession_2016,_Vienna.jpg",
+    "by": "Thomas Ledl",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Secession_2016%2C_Vienna.jpg",
+    "place": "Secession"
+   }
   },
   {
    "slug": "barcelona",
@@ -78,7 +127,14 @@
    "center": [
     41.39,
     2.165
-   ]
+   ],
+   "cover": {
+    "file": "The_Barcelona_Pavilion,_Barcelona,_2010.jpg",
+    "by": "Ashley Pomeroy",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg",
+    "place": "Barcelona Pavilion"
+   }
   },
   {
    "slug": "berlin",
@@ -88,7 +144,14 @@
    "center": [
     52.51,
     13.39
-   ]
+   ],
+   "cover": {
+    "file": "Berlin_Neues_Museum_001.JPG",
+    "by": "Janericloebe",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Berlin_Neues_Museum_001.JPG",
+    "place": "Neues Museum"
+   }
   },
   {
    "slug": "amsterdam",
@@ -98,7 +161,14 @@
    "center": [
     52.37,
     4.895
-   ]
+   ],
+   "cover": {
+    "file": "Amsterdam_Het_Schip_006.JPG",
+    "by": "Janericloebe",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Amsterdam_Het_Schip_006.JPG",
+    "place": "Het Schip"
+   }
   }
  ],
  "sources": [

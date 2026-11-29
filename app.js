@@ -68,6 +68,8 @@
     walk: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l6.5 17-6.5-3.6-6.5 3.6z"/></svg>',
     save: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
     saved: '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
+    share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 12v7.5h14V12"/></svg>',
+    maps: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"/><path d="M9 4v14M15 6v14"/></svg>',
     been: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.2l2.4 2.4 4.8-5"/></svg>'
   };
 
@@ -355,23 +357,31 @@
     $('#backLabel').textContent = state.cities.get(state.slug)?.city || 'All places';
     const isSaved = state.saved.has(k), isVisited = state.visited.has(k);
     const fig = p.photo ? `<figure class="photo"><img src="${photoUrl(p, 1000)}" alt="${esc(p.name)}" loading="eager" onload="this.closest('figure').classList.add('loaded')" onerror="this.closest('figure').remove()">
-        <figcaption>Photo: <a href="${p.photo.source}" target="_blank" rel="noopener">${esc(p.photo.by)}</a> · ${esc(p.photo.license)}</figcaption></figure>` : '';
-    $('#detail').innerHTML = `${fig}${SEAL}
-      <div class="kicker">${esc(p.category)} · ${esc(p.area)}</div>
+        <figcaption><a href="${p.photo.source}" target="_blank" rel="noopener">${esc(p.photo.by)}</a> · ${esc(p.photo.license)}</figcaption></figure>` : '';
+    const dist = state.me && p._d < 100000 ? `<span class="dot-sep">·</span>${fmtDist(p._d)}` : '';
+    $('#detail').innerHTML = `${fig}<div class="dbody">
+      <div class="kicker">${esc(p.category)} <span class="dot-sep">·</span> ${esc(p.area)}</div>
       <h2>${esc(p.name)}</h2>
-      <p class="addr">${esc(p.address || '')}${state.me && p._d < 100000 ? '<br>' + fmtDist(p._d) + ' walk' : ''}</p>
-      <p class="note">${esc(p.note || '')}</p>
-      <a class="gmaps" href="${mapsUrl(p)}" target="_blank" rel="noopener">Open in Google Maps <span aria-hidden="true">↗</span></a>
-      <div class="actions">
-        <a class="act primary" href="${directionsUrl(p)}" target="_blank" rel="noopener">${ICON.walk}Walk there</a>
-        <button class="act${isSaved ? ' on' : ''}" id="saveBtn">${isSaved ? ICON.saved + 'Saved' : ICON.save + 'Save'}</button>
-        <button class="act${isVisited ? ' on' : ''}" id="visitBtn">${ICON.been}${isVisited ? 'Visited' : 'Been'}</button>
+      <p class="addr">${esc(p.address || '')}${dist}</p>
+      <div class="ring-actions">
+        <a class="ra primary" href="${directionsUrl(p)}" target="_blank" rel="noopener"><span>${ICON.walk}</span>Walk</a>
+        <button class="ra${isSaved ? ' on' : ''}" id="saveBtn"><span>${isSaved ? ICON.saved : ICON.save}</span>${isSaved ? 'Saved' : 'Save'}</button>
+        <button class="ra${isVisited ? ' on' : ''}" id="visitBtn"><span>${ICON.been}</span>${isVisited ? 'Visited' : 'Been'}</button>
+        <button class="ra" id="shareBtn"><span>${ICON.share}</span>Share</button>
+        <a class="ra" href="${mapsUrl(p)}" target="_blank" rel="noopener"><span>${ICON.maps}</span>Maps</a>
       </div>
+      <p class="note">${esc(p.note || '')}</p>
       <div class="notes">
         <label for="noteInput">Beta note</label>
         <textarea id="noteInput" placeholder="What worked, what didn't, what's missing…">${esc(state.notes[k] || '')}</textarea>
         <div class="saved-hint" id="noteHint"></div>
-      </div>`;
+      </div></div>`;
+    $('#shareBtn').onclick = async () => {
+      const url = location.origin + location.pathname + '#' + state.slug + '-' + id;
+      const data = { title: p.name + ' — Talisman', text: p.note || p.name, url };
+      try { if (navigator.share) { await navigator.share(data); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
+      try { await navigator.clipboard.writeText(url); toast('Link copied'); } catch { toast(url, 5000); }
+    };
     $('#saveBtn').onclick = () => toggle('saved', id);
     $('#visitBtn').onclick = () => toggle('visited', id);
     let t;
@@ -385,17 +395,17 @@
     };
     // three nearest neighbours — for wandering on foot
     const near = state.places.filter(x => x.id !== id)
-      .map(x => ({ x, d: haversine([p.lat, p.lng], [x.lat, x.lng]) })).sort((a, b) => a.d - b.d).slice(0, 3);
-    const nb = $('#nearby'); nb.innerHTML = '<div class="nearby"><h4>Nearby, on foot</h4></div>';
-    const ol = el('ol', 'list');
+      .map(x => ({ x, d: haversine([p.lat, p.lng], [x.lat, x.lng]) })).sort((a, b) => a.d - b.d).slice(0, 6);
+    const nb = $('#nearby'); nb.innerHTML = '<h4 class="sec">Nearby, on foot</h4>';
+    const rail = el('div', 'near-rail');
     for (const { x, d } of near) {
-      const li = el('li', 'item' + (state.saved.has(key(x.id)) ? ' saved' : ''));
-      li.tabIndex = 0;
-      li.innerHTML = `<span class="glyph">${glyph(x.category)}</span><div><h3>${esc(x.name)}</h3><div class="meta">${esc(x.category)} · ${esc(x.area)}</div></div><span class="dist">${fmtDist(d).replace(' · ', '<br>')}</span>`;
-      li.onclick = () => openPlace(x.id);
-      ol.appendChild(li);
+      const c = el('button', 'near-card');
+      c.innerHTML = `<span class="nc-img">${x.photo ? `<img src="${photoUrl(x, 400)}" alt="" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">` : glyph(x.category)}</span>
+        <span class="nc-name">${esc(x.name)}</span><span class="nc-meta">${esc(x.category)} · ${fmtDist(d).split(' · ')[1] || fmtDist(d)}</span>`;
+      c.onclick = () => openPlace(x.id);
+      rail.appendChild(c);
     }
-    nb.firstChild.appendChild(ol);
+    nb.appendChild(rail);
     $('#detailView').scrollTop = 0;
     if (sheet.dataset.state === 'peek') setSheet('half');
     refreshMarkers();
@@ -444,6 +454,7 @@
     if (!keepSelection) { state.selected = null; $('#detailView').classList.add('hidden'); $('#listView').classList.remove('hidden'); }
     updateDistances();
     $('#cityLabel').textContent = data.city;
+    $('#sheetCity').textContent = data.city; $('#sheetCountry').textContent = data.country || '';
     $('#searchInput').placeholder = `Search ${data.city}`;
     $('#dataNote').textContent = `${data.city}: ${data.version || 'unversioned'} · ${state.places.length} places`;
     clearMarkers();
@@ -465,8 +476,8 @@
     for (const c of state.index.cities) {
       const card = el('button', 'city-card');
       card.setAttribute('role', 'listitem');
-      card.innerHTML = `${SEAL}<div class="ctry">${esc(c.country)}</div><h2>${esc(c.city)}</h2><div class="cnt">${c.count} places</div>
-        <div class="open"><span>Open the guide</span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6" stroke="currentColor" stroke-width="1.3" fill="none"/></svg></div>`;
+      const cov = c.cover ? `<img class="cc-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(c.cover.file)}?width=700" alt="" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">` : '';
+      card.innerHTML = `${cov}<span class="cc-shade"></span><span class="cc-body"><span class="ctry">${esc(c.country)}</span><span class="cc-name">${esc(c.city)}</span><span class="cnt">${c.count} places</span></span>${c.cover ? `<span class="cc-credit">${esc(c.cover.place)} · ${esc(c.cover.by)} · ${esc(c.cover.license)}</span>` : ''}`;
       card.onclick = async () => { if (await trySetCity(c.slug, { fit: false })) enter(false); };
       rail.appendChild(card);
       const li = el('li');

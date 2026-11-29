@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -63,6 +63,7 @@
 
   <div class="view" id="listView">
     <div class="sheet-head">
+      <div class="sheet-title"><h2 id="sheetCity">Paris</h2><span id="sheetCountry"></span></div>
       <div class="tabs" role="tablist">
         <button role="tab" class="tab active" data-tab="all" aria-selected="true">Atlas</button>
         <button role="tab" class="tab" data-tab="saved" aria-selected="false">Saved <span id="savedCount"></span></button>
@@ -118,6 +119,6 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="vendor/maplibre/maplibre-gl.js"></script>
-<script src="app.js?v=14"></script>
+<script src="app.js?v=15"></script>
 </body>
 </html>

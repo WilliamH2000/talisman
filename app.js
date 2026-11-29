@@ -286,6 +286,7 @@
       c.appendChild(b);
     }
   }
+  let animateList = false;
   function renderList() {
     const list = filtered(), ul = $('#list');
     ul.innerHTML = '';
@@ -300,12 +301,13 @@
       const k = key(p.id);
       const li = el('li', 'item' + (state.visited.has(k) ? ' visited' : '') + (state.saved.has(k) ? ' saved' : ''));
       li.tabIndex = 0;
-      li.innerHTML = `${p.photo ? `<span class="thumb"><img src="${photoUrl(p, 160)}" alt="" loading="lazy" onerror="this.remove()"></span>` : `<span class="glyph">${glyph(p.category)}</span>`}
+      li.innerHTML = `${p.photo ? `<span class="thumb"><img src="${photoUrl(p, 160)}" alt="" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></span>` : `<span class="glyph">${glyph(p.category)}</span>`}
         <div><h3>${esc(p.name)}</h3>
         <div class="meta">${esc(p.category)} · ${esc(p.area)}${state.visited.has(k) ? ' · visited' : state.saved.has(k) ? ' · <span class="saved-tag">saved</span>' : ''}</div></div>
         <span class="dist">${state.me && p._d != null && p._d < 100000 ? fmtDist(p._d).replace(' · ', '<br>') : ''}</span>`;
       li.onclick = () => openPlace(p.id);
       li.onkeydown = e => { if (e.key === 'Enter') openPlace(p.id); };
+      if (animateList && ul.children.length < 14) { li.classList.add('enter'); li.style.setProperty('--i', ul.children.length); }
       ul.appendChild(li);
     }
     const city = state.cities.get(state.slug);
@@ -338,16 +340,18 @@
       ? `https://maps.apple.com/?daddr=${p.lat},${p.lng}&q=${encodeURIComponent(p.name)}&dirflg=w`
       : `https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}&travelmode=walking`;
   }
-  function openPlace(id, { fromHash = false } = {}) {
+  function openPlace(id, { fromHash = false, quiet = false } = {}) {
     const p = state.byId.get(id); if (!p) return;
     state.selected = id;
     const k = key(id);
     if (!fromHash) history.replaceState(null, '', '#' + state.slug + '-' + id);
     if (!state.selected || $('#detailView').classList.contains('hidden')) listScroll = $('#listView').scrollTop;
+    const fromList = !$('#listView').classList.contains('hidden');
     $('#listView').classList.add('hidden'); $('#detailView').classList.remove('hidden');
+    const dv = $('#detailView'); if (!quiet) { dv.classList.remove('enter'); void dv.offsetWidth; dv.classList.add('enter'); }
     $('#backLabel').textContent = state.cities.get(state.slug)?.city || 'All places';
     const isSaved = state.saved.has(k), isVisited = state.visited.has(k);
-    const fig = p.photo ? `<figure class="photo"><img src="${photoUrl(p, 1000)}" alt="${esc(p.name)}" loading="lazy" onerror="this.closest('figure').remove()">
+    const fig = p.photo ? `<figure class="photo"><img src="${photoUrl(p, 1000)}" alt="${esc(p.name)}" loading="eager" onload="this.closest('figure').classList.add('loaded')" onerror="this.closest('figure').remove()">
         <figcaption>Photo: <a href="${p.photo.source}" target="_blank" rel="noopener">${esc(p.photo.by)}</a> · ${esc(p.photo.license)}</figcaption></figure>` : '';
     $('#detail').innerHTML = `${fig}${SEAL}
       <div class="kicker">${esc(p.category)} · ${esc(p.area)}</div>
@@ -392,13 +396,14 @@
     $('#detailView').scrollTop = 0;
     if (sheet.dataset.state === 'peek') setSheet('half');
     refreshMarkers();
-    setTimeout(() => focusOn([p.lng, p.lat]), 340);
+    if (!quiet) setTimeout(() => focusOn([p.lng, p.lat]), 340);
   }
   let listScroll = 0;
   function closePlace() {
     state.selected = null;
     if (location.hash) history.replaceState(null, '', location.pathname + location.search);
     $('#detailView').classList.add('hidden'); $('#listView').classList.remove('hidden');
+    const lv = $('#listView'); lv.classList.remove('enter'); void lv.offsetWidth; lv.classList.add('enter');
     renderAll();
     $('#listView').scrollTop = listScroll;
   }
@@ -411,8 +416,9 @@
     const set = state[kind], k = key(id);
     set.has(k) ? set.delete(k) : set.add(k);
     store.set(kind, [...set]);
-    if (set.has(k)) toast(kind === 'saved' ? 'Saved' : 'Marked as visited');
-    openPlace(id, { fromHash: true });
+    if (set.has(k)) { toast(kind === 'saved' ? 'Saved' : 'Marked as visited'); try { navigator.vibrate && navigator.vibrate(12); } catch {} }
+    openPlace(id, { fromHash: true, quiet: true });
+    const b = $(kind === 'saved' ? '#saveBtn' : '#visitBtn'); if (b) b.classList.add('pop');
     renderList();
   }
   $('#backBtn').onclick = closePlace;
@@ -438,7 +444,8 @@
     $('#searchInput').placeholder = `Search ${data.city}`;
     $('#dataNote').textContent = `${data.city}: ${data.version || 'unversioned'} · ${state.places.length} places`;
     clearMarkers();
-    renderAll();
+    animateList = true; renderAll(); animateList = false;
+    const lbl = $('#cityLabel'); lbl.classList.remove('swap'); void lbl.offsetWidth; lbl.classList.add('swap');
     if (fit) fitAll(false);
   }
   // never leave the app half-switched if a city file fails to load
@@ -462,7 +469,7 @@
       const li = el('li');
       const b = el('button', c.slug === state.slug ? 'current' : '', `<span class="n">${esc(c.city)}</span><span class="m">${esc(c.country)} · ${c.count}</span>`);
       b.onclick = async () => { $('#cityDialog').classList.add('hidden'); if (await trySetCity(c.slug)) setSheet('peek'); };
-      li.appendChild(b); list.appendChild(li);
+      li.style.setProperty('--i', list.children.length); li.appendChild(b); list.appendChild(li);
     }
   }
   $('#cityBtn').onclick = () => { renderCityPickers(); $('#cityDialog').classList.remove('hidden'); };

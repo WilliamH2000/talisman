@@ -1,5 +1,12 @@
 # Talisman changelog
 
+## 0.7 — 29 Nov 2026
+- **New logo:** a black tile with one thin white ring crossed by a single needle, blue to the north. A compass reduced to one gesture.
+- **Motion:** opening screen settles in a staggered sequence; city lists cascade in; place pages slide in from the right and the list slides back; the city name crossfades when it changes.
+- **Photos:** soft shimmer while loading, then a slow drift-in; list thumbnails fade in.
+- **Micro-interactions:** springy sheet snapping, press states on buttons, chips and tabs, a pop on Save/Been (plus a tiny vibration on Android); saving no longer re-flies the map.
+- All motion is switched off for people who set "reduce motion". Stress suite 14/14.
+
 ## 0.6 — 29 Nov 2026
 - **Pin lag fixed:** pins are now drawn by the map itself on the GPU (a symbol layer) instead of as separate page elements, so they move in lockstep while panning and zooming, including on iPhone.
 - Pins are drawn at 3x resolution for sharp Retina rendering, and scale smoothly with zoom (smaller when zoomed out).

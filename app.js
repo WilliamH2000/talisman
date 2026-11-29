@@ -119,6 +119,9 @@
     }
   }
   map.on('style.load', restyle);
+  // smaller seals when zoomed out, so dense centres don't pile up
+  const zoomClass = () => document.body.classList.toggle('far', map.getZoom() < 13.6);
+  if (!NOMAP) { map.on('zoomend', zoomClass); map.on('load', zoomClass); }
   map.on('error', e => console.warn('map', e && e.error && e.error.message));
 
   function sealEl(p) {
@@ -134,7 +137,11 @@
     const visible = new Set(filtered().map(p => p.id));
     for (const p of state.places) {
       let m = state.markers.get(p.id);
-      if (!m) { m = new maplibregl.Marker({ element: sealEl(p), anchor: 'center' }).setLngLat([p.lng, p.lat]).addTo(map); state.markers.set(p.id, m); }
+      if (!m) {
+        m = new maplibregl.Marker({ element: sealEl(p), anchor: 'center' }).setLngLat([p.lng, p.lat]).addTo(map);
+        m.getElement().setAttribute('aria-label', p.name);   // MapLibre otherwise says "Map marker"
+        state.markers.set(p.id, m);
+      }
       const e = m.getElement().firstElementChild ? m.getElement() : m.getElement();
       const k = key(p.id);
       e.classList.toggle('saved', state.saved.has(k));

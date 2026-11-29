@@ -1,5 +1,12 @@
 # Talisman changelog
 
+## 0.6 — 29 Nov 2026
+- **Pin lag fixed:** pins are now drawn by the map itself on the GPU (a symbol layer) instead of as separate page elements, so they move in lockstep while panning and zooming, including on iPhone.
+- Pins are drawn at 3x resolution for sharp Retina rendering, and scale smoothly with zoom (smaller when zoomed out).
+- The selected place shows its name under the pin.
+- Your location dot is also drawn by the map, so it no longer lags either.
+- Verified live: pins render, tapping a pin opens that place, no page errors. Stress suite 14/14.
+
 ## 0.5 — 29 Nov 2026
 **Design**
 - New palette: grey and white ground, near-black text, a single refined blue for actions and selection.

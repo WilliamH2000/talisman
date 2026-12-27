@@ -11,6 +11,7 @@ Talisman is William Hedley's editorial travel atlas: a small, hand-curated set o
 ## Structure
 - `index.html`, `styles.css`, `app.js` — the app (vanilla JS, MapLibre GL in `vendor/`).
 - `sw.js` — offline cache. Bump `VERSION` and the `?v=` query in `index.html` on every release.
+- `ios/` — native iOS shell (Capacitor 9, Swift Package Manager). Web files are copied to `www/` by `npm run build`; `npm run ios` builds and syncs. Needs Node 24+. Never edit `ios/App/App/public/` (generated).
 - `data/cities.json` — city index; `data/<slug>.json` — places (`id, name, category, area, address, lat, lng, note, maps, photo?`).
 
 ## Rules

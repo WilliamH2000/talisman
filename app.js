@@ -2,6 +2,18 @@
 (() => {
   'use strict';
 
+  // ---------- native shell (iOS app via Capacitor) ----------
+  const CAP = window.Capacitor;
+  const NATIVE = !!(CAP && CAP.isNativePlatform && CAP.isNativePlatform());
+  const plug = n => (NATIVE && CAP.Plugins && CAP.Plugins[n]) || null;
+  const WEB_URL = 'https://williamh2000.github.io/talisman/';
+  const tap = (style = 'LIGHT') => {
+    const h = plug('Haptics');
+    if (h) { h.impact({ style }).catch(() => {}); return; }
+    try { navigator.vibrate && navigator.vibrate(12); } catch {}
+  };
+  if (NATIVE) document.documentElement.classList.add('native');
+
   // ---------- storage ----------
   const store = {
     get(k, d) { try { const v = localStorage.getItem('talisman:' + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
@@ -172,7 +184,7 @@
         'text-color': '#111214', 'text-halo-color': '#FFFFFF', 'text-halo-width': 1.6
       }
     });
-    map.on('click', 'pins', e => { const f = e.features && e.features[0]; if (f) openPlace(f.properties.id); });
+    map.on('click', 'pins', e => { const f = e.features && e.features[0]; if (f) { tap(); openPlace(f.properties.id); } });
     map.on('mouseenter', 'pins', () => { map.getCanvas().style.cursor = 'pointer'; });
     map.on('mouseleave', 'pins', () => { map.getCanvas().style.cursor = ''; });
     pinsReady = true;
@@ -442,8 +454,10 @@
         <div class="saved-hint" id="noteHint"></div>
       </div></div>`;
     $('#shareBtn').onclick = async () => {
-      const url = location.origin + location.pathname + '#' + state.slug + '-' + id;
+      const url = (NATIVE ? WEB_URL : location.origin + location.pathname) + '#' + state.slug + '-' + id;
       const data = { title: p.name + ' — Talisman', text: p.note || p.name, url };
+      const ns = plug('Share');
+      if (ns) { try { await ns.share({ ...data, dialogTitle: 'Share place' }); } catch {} return; }
       try { if (navigator.share) { await navigator.share(data); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
       try { await navigator.clipboard.writeText(url); toast('Link copied'); } catch { toast(url, 5000); }
     };
@@ -493,7 +507,7 @@
     const set = state[kind], k = key(id);
     set.has(k) ? set.delete(k) : set.add(k);
     store.set(kind, [...set]);
-    if (set.has(k)) { toast(kind === 'saved' ? 'Saved' : 'Marked as visited'); try { navigator.vibrate && navigator.vibrate(12); } catch {} }
+    if (set.has(k)) { toast(kind === 'saved' ? 'Saved' : 'Marked as visited'); tap('MEDIUM'); }
     openPlace(id, { fromHash: true, quiet: true });
     const b = $(kind === 'saved' ? '#saveBtn' : '#visitBtn'); if (b) b.classList.add('pop');
     renderList();
@@ -683,7 +697,7 @@
       try { startSlideshow(); } catch {}
       if (state.me) { updateDistances(); renderList(); }
       if (hid && state.byId.has(hid)) { opening.classList.add('hidden'); openPlace(hid, { fromHash: true }); }
-      if (isIOS && !standalone && !store.get('installHinted2', false)) {
+      if (!NATIVE && isIOS && !standalone && !store.get('installHinted2', false)) {
         store.set('installHinted2', true);
         setTimeout(() => toast('Install: tap Share, then “Add to Home Screen”', 4500), 1800);
       }
@@ -694,7 +708,7 @@
   })();
 
   window.addEventListener('resize', () => { if (wide()) setSheet('full'); });
-  if ('serviceWorker' in navigator) {
+  if (!NATIVE && 'serviceWorker' in navigator) {
     window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(e => console.warn('SW', e)));
   }
 })();

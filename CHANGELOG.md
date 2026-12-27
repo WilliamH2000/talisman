@@ -1,5 +1,15 @@
 # Talisman changelog
 
+## 1.1 — iOS app shell — 27 Dec 2026
+**Native iPhone app (Capacitor 9)**
+- New `ios/` Xcode project wraps the same web app, bundled on the phone (no website load), app ID `com.williamhedley.talisman`, iOS 16+.
+- Native share sheet (shares the public web link), haptic taps on pins and on save/visited, light status bar over the imagery.
+- App icon from the needle mark; launch screen in the grey ground with the needle (lower half in ink so it reads on grey).
+- Location permission text added; export-compliance flag set (no custom encryption).
+- Inside the app: no service worker, no "Add to Home Screen" prompts.
+- `npm run ios` rebuilds `www/` from the web files and syncs it into Xcode.
+- Web release bumped to v21. Stress suite 15/15, plus a simulated-native check (haptics, share, no SW, no install prompt, no errors).
+
 ## 1.0 beta — 29 Nov 2026
 **Photography first**
 - 142 more places now have openly licensed Wikimedia Commons photographs (218 of 313 in total). Every match was checked by location, and about 45 wrong-subject results (neighbouring buildings, streets, maps, unrelated paintings) were rejected by hand.

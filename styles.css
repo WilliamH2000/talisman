@@ -364,3 +364,6 @@ body.no-map .fab,body.no-map .handle-zone{display:none}
 #detail .hero.no-photo h2{color:var(--ink)}
 #detail .hero.no-photo .kicker{color:var(--mute)}
 #detail .hero .kicker{padding-right:0}
+
+/* 1.1 native iOS shell: no web install prompts inside the app */
+.native #installBtn, .native #installHelp { display: none !important; }

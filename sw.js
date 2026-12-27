@@ -1,5 +1,5 @@
 /* Talisman service worker */
-const VERSION = 'v20';
+const VERSION = 'v21';
 const SHELL = `talisman-shell-${VERSION}`;
 const MAP = 'talisman-map-v2';
 const MAX_MAP_ITEMS = 2500;

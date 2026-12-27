@@ -1,0 +1,15 @@
+{
+  "appId": "com.williamhedley.talisman",
+  "appName": "Talisman",
+  "webDir": "www",
+  "backgroundColor": "#F3F3F1",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#F3F3F1",
+    "scheme": "Talisman"
+  },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 600, "launchAutoHide": true, "backgroundColor": "#F3F3F1", "showSpinner": false },
+    "StatusBar": { "style": "LIGHT", "overlaysWebView": true }
+  }
+}

@@ -566,6 +566,292 @@
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ritz.jpg"
    }
+  },
+  {
+   "id": "musee-chasse-nature",
+   "name": "Musée de la Chasse et de la Nature",
+   "category": "Art",
+   "area": "Le Marais",
+   "address": "62 Rue des Archives, 75003",
+   "lat": 48.86132,
+   "lng": 2.35874,
+   "note": "A hunting museum that turns out to be about wonder. Stuffed foxes, Rubens and contemporary art share a Marais mansion. The owl ceiling upstairs is the room to find.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20de%20la%20Chasse%20et%20de%20la%20Nature%2C%2062%20Rue%20des%20Archives%2C%2075003%2C%20Paris",
+   "photo": {
+    "file": "Musée_de_la_Chasse_et_de_la_Nature_Paris_Aug_2026_11.jpg",
+    "by": "Heidi Meudt",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_la_Chasse_et_de_la_Nature_Paris_Aug_2026_11.jpg"
+   }
+  },
+  {
+   "id": "musee-gustave-moreau",
+   "name": "Musée Gustave Moreau",
+   "category": "Art",
+   "area": "Nouvelle Athènes",
+   "address": "14 Rue Catherine de La Rochefoucauld, 75009",
+   "lat": 48.8779,
+   "lng": 2.33455,
+   "note": "The painter's house and studio, hung frame to frame as he left it. Climb the spiral stair to the double-height atelier. Small, strange and rarely crowded.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20Gustave%20Moreau%2C%2014%20Rue%20Catherine%20de%20La%20Rochefoucauld%2C%2075009%2C%20Paris",
+   "photo": {
+    "file": "Paris_Musee_Gustave-Moreau_5.jpg",
+    "by": "Andreas Praefcke",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Paris_Musee_Gustave-Moreau_5.jpg"
+   }
+  },
+  {
+   "id": "musee-cernuschi",
+   "name": "Musée Cernuschi",
+   "category": "Art",
+   "area": "Parc Monceau",
+   "address": "7 Avenue Vélasquez, 75008",
+   "lat": 48.87943,
+   "lng": 2.31256,
+   "note": "A banker's collection of Asian art in a townhouse at the gate of Parc Monceau. The great bronze Buddha fills its own hall. The permanent galleries are free.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20Cernuschi%2C%207%20Avenue%20V%C3%A9lasquez%2C%2075008%2C%20Paris",
+   "photo": {
+    "file": "Musée_Cernuschi_-_exterior.JPG",
+    "by": "Daderot",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Cernuschi_-_exterior.JPG"
+   }
+  },
+  {
+   "id": "cite-architecture",
+   "name": "Cité de l'architecture",
+   "category": "Architecture",
+   "area": "Trocadéro",
+   "address": "1 Place du Trocadéro et du 11 Novembre, 75016",
+   "lat": 48.86289,
+   "lng": 2.28898,
+   "note": "Full-size casts of French cathedral portals, then a walk-in Le Corbusier apartment. The best view of the Eiffel Tower in Paris comes free with it.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Cit%C3%A9%20de%20l%27architecture%2C%201%20Place%20du%20Trocad%C3%A9ro%20et%20du%2011%20Novembre%2C%2075016%2C%20Paris",
+   "photo": {
+    "file": "Cité_de_l'architecture_001.jpg",
+    "by": "Arnaud 25",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cit%C3%A9_de_l%27architecture_001.jpg"
+   }
+  },
+  {
+   "id": "musee-arts-decoratifs",
+   "name": "Musée des Arts Décoratifs",
+   "category": "Art",
+   "area": "Louvre",
+   "address": "107 Rue de Rivoli, 75001",
+   "lat": 48.86317,
+   "lng": 2.33295,
+   "note": "Nine centuries of chairs, rooms and objects in a wing of the Louvre. The period rooms run in order, so you walk through French taste. Quieter than its neighbour.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20des%20Arts%20D%C3%A9coratifs%2C%20107%20Rue%20de%20Rivoli%2C%2075001%2C%20Paris"
+  },
+  {
+   "id": "saint-etienne-du-mont",
+   "name": "Saint-Étienne-du-Mont",
+   "category": "Architecture",
+   "area": "Latin Quarter",
+   "address": "Place Sainte-Geneviève, 75005",
+   "lat": 48.84655,
+   "lng": 2.34802,
+   "note": "The only rood screen left in Paris, with two spiral stairs that curl like lace. Gothic bones, Renaissance dress. Pascal and Racine are buried here.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Saint-%C3%89tienne-du-Mont%2C%20Place%20Sainte-Genevi%C3%A8ve%2C%2075005%2C%20Paris",
+   "photo": {
+    "file": "St-Etienne-du-Mont_Exterior,_Paris,_France_-_Diliff.jpg",
+    "by": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:St-Etienne-du-Mont_Exterior%2C_Paris%2C_France_-_Diliff.jpg"
+   }
+  },
+  {
+   "id": "bibliotheque-sainte-genevieve",
+   "name": "Bibliothèque Sainte-Geneviève",
+   "category": "Books",
+   "area": "Latin Quarter",
+   "address": "10 Place du Panthéon, 75005",
+   "lat": 48.84714,
+   "lng": 2.34575,
+   "note": "Labrouste's reading room: cast-iron arches over long tables of green lamps. One of the first iron buildings in Paris and still a working library. Visitors are let in at set times.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Biblioth%C3%A8que%20Sainte-Genevi%C3%A8ve%2C%2010%20Place%20du%20Panth%C3%A9on%2C%2075005%2C%20Paris",
+   "photo": {
+    "file": "Bibliothèque_Sainte-Genevieve,_Paris_5_June_2015.jpg",
+    "by": "Tom Hilton",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Biblioth%C3%A8que_Sainte-Genevieve%2C_Paris_5_June_2015.jpg"
+   }
+  },
+  {
+   "id": "grandes-serres",
+   "name": "Grandes Serres du Jardin des Plantes",
+   "category": "Garden",
+   "area": "Jardin des Plantes",
+   "address": "Allée Mangin, Jardin des Plantes, 75005",
+   "lat": 48.84299,
+   "lng": 2.35677,
+   "note": "Glasshouses of 1830s iron, each a different climate. The tropical rainforest room steams the lens of every camera. Come on a grey day for the contrast.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Grandes%20Serres%20du%20Jardin%20des%20Plantes%2C%20All%C3%A9e%20Mangin%2C%20Jardin%20des%20Plantes%2C%2075005%2C%20Paris",
+   "photo": {
+    "file": "Jardin_des_plantes_Paris_Serre_de_l'histoire_des_plantes1.JPG",
+    "by": "Rémih",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jardin_des_plantes_Paris_Serre_de_l%27histoire_des_plantes1.JPG"
+   }
+  },
+  {
+   "id": "square-du-vert-galant",
+   "name": "Square du Vert-Galant",
+   "category": "Garden",
+   "area": "Île de la Cité",
+   "address": "Place du Pont-Neuf, 75001",
+   "lat": 48.85741,
+   "lng": 2.34033,
+   "note": "The prow of the Île de la Cité, below the Pont Neuf. A willow, the river on both sides and nothing to buy. Take a bottle down at sunset.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Square%20du%20Vert-Galant%2C%20Place%20du%20Pont-Neuf%2C%2075001%2C%20Paris",
+   "photo": {
+    "file": "Le_Vert_galant.jpg",
+    "by": "Inocybe - Piero d'Houin",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Vert_galant.jpg"
+   }
+  },
+  {
+   "id": "parc-monceau",
+   "name": "Parc Monceau",
+   "category": "Garden",
+   "area": "8th arrondissement",
+   "address": "35 Boulevard de Courcelles, 75008",
+   "lat": 48.87937,
+   "lng": 2.30887,
+   "note": "An eighteenth-century folly garden with a colonnade reflected in a pond. Proust walked here; nannies still do. Gilded gates, no tourists.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Parc%20Monceau%2C%2035%20Boulevard%20de%20Courcelles%2C%2075008%2C%20Paris",
+   "photo": {
+    "file": "Rotonde_Chartres_Paris_3.jpg",
+    "by": "Chabe01",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rotonde_Chartres_Paris_3.jpg"
+   }
+  },
+  {
+   "id": "ten-belles",
+   "name": "Ten Belles",
+   "category": "Café",
+   "area": "Canal Saint-Martin",
+   "address": "10 Rue de la Grange aux Belles, 75010",
+   "lat": 48.87349,
+   "lng": 2.36474,
+   "note": "A small coffee bar off the canal that helped start Paris's speciality coffee. Good bread, a few stools, a mezzanine. Take the cup to the water.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ten%20Belles%2C%2010%20Rue%20de%20la%20Grange%20aux%20Belles%2C%2075010%2C%20Paris"
+  },
+  {
+   "id": "little-red-door",
+   "name": "Little Red Door",
+   "category": "Bar",
+   "area": "Le Marais",
+   "address": "60 Rue Charlot, 75003",
+   "lat": 48.86366,
+   "lng": 2.36359,
+   "note": "Behind an unmarked red door, one of the world's most decorated cocktail bars. The menu changes each year around an idea. Arrive early or wait.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Little%20Red%20Door%2C%2060%20Rue%20Charlot%2C%2075003%2C%20Paris"
+  },
+  {
+   "id": "clown-bar",
+   "name": "Clown Bar",
+   "category": "Food",
+   "area": "Oberkampf",
+   "address": "114 Rue Amelot, 75011",
+   "lat": 48.86362,
+   "lng": 2.36718,
+   "note": "Belle Époque tiles of circus clowns next to the Cirque d'Hiver, and a kitchen far more serious than the room. Natural wine, small plates, sit at the bar.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Clown%20Bar%2C%20114%20Rue%20Amelot%2C%2075011%2C%20Paris"
+  },
+  {
+   "id": "le-baratin",
+   "name": "Le Baratin",
+   "category": "Food",
+   "area": "Belleville",
+   "address": "3 Rue Jouye-Rouve, 75020",
+   "lat": 48.87308,
+   "lng": 2.38286,
+   "note": "A Belleville bistro where chefs go on their night off. A chalkboard menu, plain cooking done perfectly, a serious cellar. Book, and expect no fuss.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Le%20Baratin%2C%203%20Rue%20Jouye-Rouve%2C%2075020%2C%20Paris"
+  },
+  {
+   "id": "yvon-lambert",
+   "name": "Librairie Yvon Lambert",
+   "category": "Books",
+   "area": "Le Marais",
+   "address": "14 Rue des Filles du Calvaire, 75003",
+   "lat": 48.8626,
+   "lng": 2.36601,
+   "note": "An art bookshop from the gallerist who championed Twombly and Weiner. Artists' editions, rare catalogues and a small gallery at the back.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Librairie%20Yvon%20Lambert%2C%2014%20Rue%20des%20Filles%20du%20Calvaire%2C%2075003%2C%20Paris"
+  },
+  {
+   "id": "e-dehillerin",
+   "name": "E. Dehillerin",
+   "category": "Shop",
+   "area": "Les Halles",
+   "address": "18–20 Rue Coquillière, 75001",
+   "lat": 48.86381,
+   "lng": 2.34281,
+   "note": "Copper pans hung to the ceiling since 1820. Julia Child shopped here. Dim, creaking, and the right place for a knife that will outlast you.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=E.%20Dehillerin%2C%2018%E2%80%9320%20Rue%20Coquilli%C3%A8re%2C%2075001%2C%20Paris",
+   "photo": {
+    "file": "E._Dehillerin_-_Rue_Coquillière,_Paris_2014.jpg",
+    "by": "Esther Westerveld",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:E._Dehillerin_-_Rue_Coquilli%C3%A8re%2C_Paris_2014.jpg"
+   }
+  },
+  {
+   "id": "astier-de-villatte",
+   "name": "Astier de Villatte",
+   "category": "Shop",
+   "area": "Saint-Honoré",
+   "address": "173 Rue Saint-Honoré, 75001",
+   "lat": 48.86399,
+   "lng": 2.33367,
+   "note": "White glazed ceramics made by hand in Paris, sold in an old shop of dark wood. Irregular, chalky and quietly expensive. The candles too.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Astier%20de%20Villatte%2C%20173%20Rue%20Saint-Honor%C3%A9%2C%2075001%2C%20Paris"
+  },
+  {
+   "id": "pavillon-suisse",
+   "name": "Pavillon Suisse",
+   "category": "Architecture",
+   "area": "Cité Universitaire",
+   "address": "7K Boulevard Jourdan, 75014",
+   "lat": 48.81811,
+   "lng": 2.34219,
+   "note": "Le Corbusier's student hall on pilotis, 1933: a prototype for half the buildings that followed. A room is kept as he designed it. Pierre Jeanneret's furniture throughout.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Pavillon%20Suisse%2C%207K%20Boulevard%20Jourdan%2C%2075014%2C%20Paris"
+  },
+  {
+   "id": "musee-marmottan-monet",
+   "name": "Musée Marmottan Monet",
+   "category": "Art",
+   "area": "Passy",
+   "address": "2 Rue Louis Boilly, 75016",
+   "lat": 48.85941,
+   "lng": 2.26726,
+   "note": "The largest Monet collection anywhere, in a hunting lodge by the Bois de Boulogne. Impression, Sunrise is here. Downstairs, the late water lilies go almost abstract.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20Marmottan%20Monet%2C%202%20Rue%20Louis%20Boilly%2C%2075016%2C%20Paris"
+  },
+  {
+   "id": "musee-de-cluny",
+   "name": "Musée de Cluny",
+   "category": "Art",
+   "area": "Latin Quarter",
+   "address": "6 Place Paul Painlevé, 75005",
+   "lat": 48.85065,
+   "lng": 2.34356,
+   "note": "The Lady and the Unicorn tapestries in a round, dark room of their own. Roman baths underneath, a Gothic abbot's house on top. Medieval Paris in one block.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20de%20Cluny%2C%206%20Place%20Paul%20Painlev%C3%A9%2C%2075005%2C%20Paris",
+   "photo": {
+    "file": "Paris_2012-aout-0006-2-Hotel-de-Cluny.jpg",
+    "by": "Pline",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paris_2012-aout-0006-2-Hotel-de-Cluny.jpg"
+   }
   }
  ],
  "slug": "paris",

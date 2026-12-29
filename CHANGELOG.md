@@ -1,5 +1,14 @@
 # Talisman changelog
 
+## 1.2 — 60 new places — 29 Dec 2026
+**Paris, London and Rome: 20 more each** (Paris 54, London 51, Rome 52; 373 places in total)
+- Paris: Musée de la Chasse et de la Nature, Gustave Moreau, Cernuschi, Cité de l'architecture, Arts Décoratifs, Saint-Étienne-du-Mont, Bibliothèque Sainte-Geneviève, Grandes Serres, Square du Vert-Galant, Parc Monceau, Ten Belles, Little Red Door, Clown Bar, Le Baratin, Yvon Lambert, E. Dehillerin, Astier de Villatte, Pavillon Suisse, Marmottan Monet, Cluny.
+- London: Courtauld, Dulwich Picture Gallery, Estorick Collection, Whitechapel Gallery, Wellcome Collection, Chelsea Physic Garden, Phoenix Garden, Hampstead Pergola, Christ Church Spitalfields, Brunswick Centre, Wilton's Music Hall, London Review Bookshop, Heywood Hill, Quality Chop House, E. Pellicci, Maison Bertaux, Gordon's Wine Bar, Ye Olde Mitre, James Smith & Sons, Labour and Wait.
+- Rome: Museo Andersen, Museo Mario Praz, Galleria Spada, Palazzo Barberini, Santa Prassede, Santo Stefano Rotondo, Santi Quattro Coronati, Roseto Comunale, Orto Botanico, Parco degli Acquedotti, Villa Torlonia, Jubilee Church, Biblioteca Vallicelliana, Da Cesare al Casaletto, Da Remo, Pasticceria Regoli, Il Goccetto, Freni e Frizioni, Santa Sabina, Antica Erboristeria Romana.
+- Every coordinate from OpenStreetMap (Nominatim). Santa Costanza and Ai Monasteri were dropped because OSM had no usable point; Santa Sabina and Antica Erboristeria Romana took their places.
+- 43 of the 60 have a freely licensed Wikimedia Commons photo, matched by location and checked by eye. Logos, a coat of arms, a non-free painting and neighbouring buildings were rejected. The other 17 (mostly bars, cafés and shops) use the hand-drawn sketch.
+- All notes are original Talisman copy. Web release v22.
+
 ## 1.1 — iOS app shell — 27 Dec 2026
 **Native iPhone app (Capacitor 9)**
 - New `ios/` Xcode project wraps the same web app, bundled on the phone (no website load), app ID `com.williamhedley.talisman`, iOS 16+.

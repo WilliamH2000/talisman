@@ -4,7 +4,7 @@
    "slug": "paris",
    "city": "Paris",
    "country": "France",
-   "count": 34,
+   "count": 54,
    "center": [
     48.8566,
     2.34
@@ -21,7 +21,7 @@
    "slug": "london",
    "city": "London",
    "country": "United Kingdom",
-   "count": 31,
+   "count": 51,
    "center": [
     51.5155,
     -0.12
@@ -38,7 +38,7 @@
    "slug": "rome",
    "city": "Rome",
    "country": "Italy",
-   "count": 32,
+   "count": 52,
    "center": [
     41.897,
     12.48

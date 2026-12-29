@@ -508,6 +508,328 @@
     "license": "CC BY 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:The_Connaught_1.jpg"
    }
+  },
+  {
+   "id": "courtauld-gallery",
+   "name": "The Courtauld Gallery",
+   "category": "Art",
+   "area": "Strand",
+   "address": "Somerset House, Strand, WC2R 1LA",
+   "lat": 51.51162,
+   "lng": -0.1177,
+   "note": "A small gallery of very big paintings inside Somerset House. Manet's Bar at the Folies-Bergère, Van Gogh's bandaged ear. Never as busy as it should be.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=The%20Courtauld%20Gallery%2C%20Somerset%20House%2C%20Strand%2C%20WC2R%201LA%2C%20London",
+   "photo": {
+    "file": "Coultauld_Galleries.jpg",
+    "by": "Mike Peel",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Coultauld_Galleries.jpg"
+   }
+  },
+  {
+   "id": "dulwich-picture-gallery",
+   "name": "Dulwich Picture Gallery",
+   "category": "Art",
+   "area": "Dulwich",
+   "address": "Gallery Road, SE21 7AD",
+   "lat": 51.44596,
+   "lng": -0.08633,
+   "note": "England's first public gallery, by Soane, lit from above. Old Masters in a building that taught museums how to look. Walk back through the village.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Dulwich%20Picture%20Gallery%2C%20Gallery%20Road%2C%20SE21%207AD%2C%20London",
+   "photo": {
+    "file": "Dulwich_Picture_Gallery,_main_entrance.JPG",
+    "by": "Poliphilo",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dulwich_Picture_Gallery%2C_main_entrance.JPG"
+   }
+  },
+  {
+   "id": "estorick-collection",
+   "name": "Estorick Collection",
+   "category": "Art",
+   "area": "Canonbury",
+   "address": "39a Canonbury Square, N1 2AN",
+   "lat": 51.5439,
+   "lng": -0.10054,
+   "note": "Italian Futurism in a Georgian house in Islington. Boccioni, Balla, Modigliani, and an Italian café in the garden. One of London's best-kept secrets.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Estorick%20Collection%2C%2039a%20Canonbury%20Square%2C%20N1%202AN%2C%20London"
+  },
+  {
+   "id": "whitechapel-gallery",
+   "name": "Whitechapel Gallery",
+   "category": "Art",
+   "area": "Whitechapel",
+   "address": "77–82 Whitechapel High Street, E1 7QX",
+   "lat": 51.51617,
+   "lng": -0.07032,
+   "note": "Where London first saw Picasso's Guernica and Pollock. Still the place for the next thing. The Art Nouveau façade hides a sharp modern interior.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Whitechapel%20Gallery%2C%2077%E2%80%9382%20Whitechapel%20High%20Street%2C%20E1%207QX%2C%20London",
+   "photo": {
+    "file": "Whitechapel_Gallery_2020_(3)_-_Copy.jpg",
+    "by": "GrindtXX",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Whitechapel_Gallery_2020_%283%29_-_Copy.jpg"
+   }
+  },
+  {
+   "id": "wellcome-collection",
+   "name": "Wellcome Collection",
+   "category": "Art",
+   "area": "Euston",
+   "address": "183 Euston Road, NW1 2BE",
+   "lat": 51.52597,
+   "lng": -0.13402,
+   "note": "A free museum of medicine, life and art. Strange objects from Henry Wellcome's hoard, then the reading room upstairs, a library you can lie down in.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Wellcome%20Collection%2C%20183%20Euston%20Road%2C%20NW1%202BE%2C%20London",
+   "photo": {
+    "file": "The_Wellcome_Building.jpg",
+    "by": "David Samuel",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Wellcome_Building.jpg"
+   }
+  },
+  {
+   "id": "chelsea-physic-garden",
+   "name": "Chelsea Physic Garden",
+   "category": "Garden",
+   "area": "Chelsea",
+   "address": "66 Royal Hospital Road, SW3 4HS",
+   "lat": 51.48457,
+   "lng": -0.16226,
+   "note": "A walled apothecaries' garden from 1673, by the river. London's oldest rock garden, and an olive tree that fruits outdoors. Tea in the garden afterwards.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Chelsea%20Physic%20Garden%2C%2066%20Royal%20Hospital%20Road%2C%20SW3%204HS%2C%20London",
+   "photo": {
+    "file": "Chelsea_Physic_Garden_2019-05-15.jpg",
+    "by": "Maggie Jones",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Chelsea_Physic_Garden_2019-05-15.jpg"
+   }
+  },
+  {
+   "id": "phoenix-garden",
+   "name": "Phoenix Garden",
+   "category": "Garden",
+   "area": "Covent Garden",
+   "address": "21 Stacey Street, WC2H 8DG",
+   "lat": 51.51465,
+   "lng": -0.12857,
+   "note": "A wild community garden behind a car park in the middle of the West End. Frogs, benches, total quiet. Built by volunteers on a bomb site.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Phoenix%20Garden%2C%2021%20Stacey%20Street%2C%20WC2H%208DG%2C%20London",
+   "photo": {
+    "file": "Phoenix_Gardens,_London_Borough_of_Camden,_WC2_(3304748918).jpg",
+    "by": "Ewan Munro",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Phoenix_Gardens%2C_London_Borough_of_Camden%2C_WC2_%283304748918%29.jpg"
+   }
+  },
+  {
+   "id": "hampstead-pergola",
+   "name": "Hampstead Pergola and Hill Garden",
+   "category": "Garden",
+   "area": "Hampstead",
+   "address": "Inverforth Close, NW3 7EU",
+   "lat": 51.56453,
+   "lng": -0.18195,
+   "note": "An Edwardian pergola raised on the Heath, half-ruined and overgrown with wisteria. Stone columns and a long view west. Go in May.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Hampstead%20Pergola%20and%20Hill%20Garden%2C%20Inverforth%20Close%2C%20NW3%207EU%2C%20London",
+   "photo": {
+    "file": "Hampsted_Pergola_2021-07-01_13.49.30.jpg",
+    "by": "Chris j wood",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hampsted_Pergola_2021-07-01_13.49.30.jpg"
+   }
+  },
+  {
+   "id": "christ-church-spitalfields",
+   "name": "Christ Church Spitalfields",
+   "category": "Architecture",
+   "area": "Spitalfields",
+   "address": "Commercial Street, E1 6LY",
+   "lat": 51.51912,
+   "lng": -0.07375,
+   "note": "Hawksmoor's white tower over the market, 1729. Inside it's all light and proportion. Restored after decades of ruin; the crypt holds a café.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Christ%20Church%20Spitalfields%2C%20Commercial%20Street%2C%20E1%206LY%2C%20London",
+   "photo": {
+    "file": "Christ_Church_Spitalfields_by_day.JPG",
+    "by": "TerenceChisholm",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Christ_Church_Spitalfields_by_day.JPG"
+   }
+  },
+  {
+   "id": "brunswick-centre",
+   "name": "Brunswick Centre",
+   "category": "Architecture",
+   "area": "Bloomsbury",
+   "address": "Brunswick Square, WC1N 1BS",
+   "lat": 51.52432,
+   "lng": -0.12379,
+   "note": "Patrick Hodgkinson's stepped concrete megastructure: flats in terraces over a shopping street. Once hated, now listed. Walk the length of it, then look up.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Brunswick%20Centre%2C%20Brunswick%20Square%2C%20WC1N%201BS%2C%20London",
+   "photo": {
+    "file": "Brunswick_Centre_(4136275375).jpg",
+    "by": "mibuchat",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brunswick_Centre_%284136275375%29.jpg"
+   }
+  },
+  {
+   "id": "wiltons-music-hall",
+   "name": "Wilton's Music Hall",
+   "category": "Architecture",
+   "area": "Wapping",
+   "address": "1 Graces Alley, E1 8JB",
+   "lat": 51.51064,
+   "lng": -0.06689,
+   "note": "The world's oldest surviving grand music hall, its walls left peeling on purpose. The Mahogany Bar serves drinks by candlelight. See whatever's on.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Wilton%27s%20Music%20Hall%2C%201%20Graces%20Alley%2C%20E1%208JB%2C%20London",
+   "photo": {
+    "file": "The_Front_Door_of_Wilton'_s_Music_Hall_(2010).jpg",
+    "by": "James Perry",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Front_Door_of_Wilton%27_s_Music_Hall_%282010%29.jpg"
+   }
+  },
+  {
+   "id": "london-review-bookshop",
+   "name": "London Review Bookshop",
+   "category": "Books",
+   "area": "Bloomsbury",
+   "address": "14 Bury Place, WC1A 2JL",
+   "lat": 51.51855,
+   "lng": -0.12424,
+   "note": "The best-stocked shelves in London, picked by the people behind the London Review of Books. Poetry and history run deep. The cake shop next door completes it.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=London%20Review%20Bookshop%2C%2014%20Bury%20Place%2C%20WC1A%202JL%2C%20London"
+  },
+  {
+   "id": "heywood-hill",
+   "name": "Heywood Hill",
+   "category": "Books",
+   "area": "Mayfair",
+   "address": "10 Curzon Street, W1J 5HH",
+   "lat": 51.50701,
+   "lng": -0.14657,
+   "note": "A Mayfair bookshop where Nancy Mitford once worked. New books, first editions and a famous subscription service. Small, quiet, full of opinion.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Heywood%20Hill%2C%2010%20Curzon%20Street%2C%20W1J%205HH%2C%20London",
+   "photo": {
+    "file": "Heywood_Hill_(2345074745).jpg",
+    "by": "Herry Lawford",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Heywood_Hill_%282345074745%29.jpg"
+   }
+  },
+  {
+   "id": "quality-chop-house",
+   "name": "Quality Chop House",
+   "category": "Food",
+   "area": "Clerkenwell",
+   "address": "88–94 Farringdon Road, EC1R 3EA",
+   "lat": 51.52477,
+   "lng": -0.11005,
+   "note": "A Victorian working-men's chop house with the original narrow pew booths. The confit potatoes are famous for a reason. Exmouth Market is round the corner.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Quality%20Chop%20House%2C%2088%E2%80%9394%20Farringdon%20Road%2C%20EC1R%203EA%2C%20London"
+  },
+  {
+   "id": "e-pellicci",
+   "name": "E. Pellicci",
+   "category": "Café",
+   "area": "Bethnal Green",
+   "address": "332 Bethnal Green Road, E2 0AG",
+   "lat": 51.5265,
+   "lng": -0.06338,
+   "note": "A family-run café since 1900, Art Deco marquetry floor to ceiling. Full English, Italian warmth, everyone talks to everyone. Cash and a little patience.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=E.%20Pellicci%2C%20332%20Bethnal%20Green%20Road%2C%20E2%200AG%2C%20London",
+   "photo": {
+    "file": "London_Borough_of_Tower_Hamlets_-_E._Pellicci_Cafe_-_20230330173314.jpg",
+    "by": "Hjamesberglen",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London_Borough_of_Tower_Hamlets_-_E._Pellicci_Cafe_-_20230330173314.jpg"
+   }
+  },
+  {
+   "id": "maison-bertaux",
+   "name": "Maison Bertaux",
+   "category": "Café",
+   "area": "Soho",
+   "address": "28 Greek Street, W1D 5DQ",
+   "lat": 51.51332,
+   "lng": -0.1302,
+   "note": "Soho's oldest pâtisserie, founded by a Communard in 1871. Eclairs and tea at chipped tables. Old Soho, still standing.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Maison%20Bertaux%2C%2028%20Greek%20Street%2C%20W1D%205DQ%2C%20London",
+   "photo": {
+    "file": "Maison_Bertaux,_Soho,_London_(3104693962).jpg",
+    "by": "Ewan Munro",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Maison_Bertaux%2C_Soho%2C_London_%283104693962%29.jpg"
+   }
+  },
+  {
+   "id": "gordons-wine-bar",
+   "name": "Gordon's Wine Bar",
+   "category": "Bar",
+   "area": "Embankment",
+   "address": "47 Villiers Street, WC2N 6NE",
+   "lat": 51.50792,
+   "lng": -0.12331,
+   "note": "Candlelit vaults under Villiers Street, London's oldest wine bar. Sherry from the barrel, cheese and bread. The garden by the Watergate fills on summer evenings.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Gordon%27s%20Wine%20Bar%2C%2047%20Villiers%20Street%2C%20WC2N%206NE%2C%20London",
+   "photo": {
+    "file": "Gordon's_Wine_Bar,_20130414_181.jpg",
+    "by": "Elisa.rolle",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gordon%27s_Wine_Bar%2C_20130414_181.jpg"
+   }
+  },
+  {
+   "id": "ye-olde-mitre",
+   "name": "Ye Olde Mitre",
+   "category": "Bar",
+   "area": "Holborn",
+   "address": "1 Ely Court, EC1N 6SJ",
+   "lat": 51.51843,
+   "lng": -0.10738,
+   "note": "A tavern hidden down an alley off Hatton Garden, built in 1546 for the Bishop of Ely's servants. A cherry tree trunk Elizabeth I danced around is in the front bar.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ye%20Olde%20Mitre%2C%201%20Ely%20Court%2C%20EC1N%206SJ%2C%20London",
+   "photo": {
+    "file": "\"Ye_Olde_Mitre\"_near_Ely_Place,_London_-_geograph.org.uk_-_4934501.jpg",
+    "by": "Neil Theasby",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Ye_Olde_Mitre%22_near_Ely_Place%2C_London_-_geograph.org.uk_-_4934501.jpg"
+   }
+  },
+  {
+   "id": "james-smith-and-sons",
+   "name": "James Smith & Sons",
+   "category": "Shop",
+   "area": "Bloomsbury",
+   "address": "53 New Oxford Street, WC1A 1BL",
+   "lat": 51.51683,
+   "lng": -0.12661,
+   "note": "Umbrellas and walking sticks since 1830, behind a perfect Victorian shopfront. Every one made to last decades. Shopping as a small theatre.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=James%20Smith%20%26%20Sons%2C%2053%20New%20Oxford%20Street%2C%20WC1A%201BL%2C%20London",
+   "photo": {
+    "file": "James_Smith_and_Sons_Umbrella_Shop_New_Oxford_Street.jpg",
+    "by": "Justinc",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:James_Smith_and_Sons_Umbrella_Shop_New_Oxford_Street.jpg"
+   }
+  },
+  {
+   "id": "labour-and-wait",
+   "name": "Labour and Wait",
+   "category": "Shop",
+   "area": "Shoreditch",
+   "address": "85 Redchurch Street, E2 7DW",
+   "lat": 51.52468,
+   "lng": -0.07332,
+   "note": "Useful things that last: enamel pans, brooms, notebooks and work coats, in a tiled old pub. Design by function, nothing for show.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Labour%20and%20Wait%2C%2085%20Redchurch%20Street%2C%20E2%207DW%2C%20London",
+   "photo": {
+    "file": "Labour_and_Wait,_Shoreditch,_E2.jpg",
+    "by": "Ewan Munro",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Labour_and_Wait%2C_Shoreditch%2C_E2.jpg"
+   }
   }
  ],
  "version": "talisman-0.4",

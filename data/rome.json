@@ -495,6 +495,310 @@
    "lng": 12.47469,
    "note": "A 1920s hotel bar with a garden terrace near Piazza del Popolo. Negroni, low lamps, old Rome.",
    "maps": "https://www.google.com/maps/search/?api=1&query=Hotel%20Locarno%20Bar%2C%20Via%20della%20Penna%2022%2C%20Rome"
+  },
+  {
+   "id": "museo-andersen",
+   "name": "Museo Hendrik Christian Andersen",
+   "category": "Art",
+   "area": "Flaminio",
+   "address": "Via Pasquale Stanislao Mancini 20, 00196",
+   "lat": 41.91413,
+   "lng": 12.47272,
+   "note": "A sculptor's villa-studio full of giant plaster bodies made for a world city that was never built. Free, empty and slightly melancholy.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Museo%20Hendrik%20Christian%20Andersen%2C%20Via%20Pasquale%20Stanislao%20Mancini%2020%2C%2000196%2C%20Rome",
+   "photo": {
+    "file": "Roma_-_Museo_Christian_Andersen.jpg",
+    "by": "Piroetta",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Roma_-_Museo_Christian_Andersen.jpg"
+   }
+  },
+  {
+   "id": "museo-mario-praz",
+   "name": "Museo Mario Praz",
+   "category": "Art",
+   "area": "Centro Storico",
+   "address": "Via Giuseppe Zanardelli 1, 00186",
+   "lat": 41.90173,
+   "lng": 12.47199,
+   "note": "The flat of a great collector of Empire furniture, kept as he lived in it. Thousands of objects in nine rooms, shown on small guided visits. A memoir you can walk through.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Museo%20Mario%20Praz%2C%20Via%20Giuseppe%20Zanardelli%201%2C%2000186%2C%20Rome",
+   "photo": {
+    "file": "Ponte_-_v_Zanardelli_Museo_napoleonico_1280292.JPG",
+    "by": "Lalupa",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ponte_-_v_Zanardelli_Museo_napoleonico_1280292.JPG"
+   }
+  },
+  {
+   "id": "galleria-spada",
+   "name": "Galleria Spada",
+   "category": "Art",
+   "area": "Campo de' Fiori",
+   "address": "Piazza Capo di Ferro 13, 00186",
+   "lat": 41.89389,
+   "lng": 12.4722,
+   "note": "Borromini's forced-perspective colonnade: nine metres that pass for thirty-five. The paintings upstairs are good; the corridor is the point.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Galleria%20Spada%2C%20Piazza%20Capo%20di%20Ferro%2013%2C%2000186%2C%20Rome",
+   "photo": {
+    "file": "Palazzo_Spada_-_Rome,_Italy_-_DSC09752.jpg",
+    "by": "Daderot",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Palazzo_Spada_-_Rome%2C_Italy_-_DSC09752.jpg"
+   }
+  },
+  {
+   "id": "palazzo-barberini",
+   "name": "Palazzo Barberini",
+   "category": "Art",
+   "area": "Quirinale",
+   "address": "Via delle Quattro Fontane 13, 00184",
+   "lat": 41.90347,
+   "lng": 12.49014,
+   "note": "Caravaggio's Judith, Raphael's Fornarina and Pietro da Cortona's ceiling, which makes the room seem to have no roof. Two staircases, one by Bernini, one by Borromini.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Palazzo%20Barberini%2C%20Via%20delle%20Quattro%20Fontane%2013%2C%2000184%2C%20Rome",
+   "photo": {
+    "file": "Palazzo_Barberini_-_esterno.jpg",
+    "by": "PubblicUsername",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Palazzo_Barberini_-_esterno.jpg"
+   }
+  },
+  {
+   "id": "santa-prassede",
+   "name": "Basilica di Santa Prassede",
+   "category": "Architecture",
+   "area": "Esquilino",
+   "address": "Via di Santa Prassede 9a, 00184",
+   "lat": 41.89624,
+   "lng": 12.49867,
+   "note": "Find the Chapel of San Zenone, lined in ninth-century gold mosaic. Put a coin in the light box. A few steps from Santa Maria Maggiore, a world away from its crowds.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Basilica%20di%20Santa%20Prassede%2C%20Via%20di%20Santa%20Prassede%209a%2C%2000184%2C%20Rome",
+   "photo": {
+    "file": "Santa_Prassede_Façade.jpg",
+    "by": "Mari27454",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_Prassede_Fa%C3%A7ade.jpg"
+   }
+  },
+  {
+   "id": "santo-stefano-rotondo",
+   "name": "Santo Stefano Rotondo",
+   "category": "Architecture",
+   "area": "Celio",
+   "address": "Via di Santo Stefano Rotondo 7, 00184",
+   "lat": 41.88487,
+   "lng": 12.49694,
+   "note": "A round fifth-century church, rings of columns around an empty centre. The frescoes of martyrdoms on the walls are not for the squeamish. Pure geometry otherwise.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Santo%20Stefano%20Rotondo%2C%20Via%20di%20Santo%20Stefano%20Rotondo%207%2C%2000184%2C%20Rome",
+   "photo": {
+    "file": "SantoStefanoRotondoByRoeslerFranz.jpg",
+    "by": "Ettore Roesler Franz",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:SantoStefanoRotondoByRoeslerFranz.jpg"
+   }
+  },
+  {
+   "id": "santi-quattro-coronati",
+   "name": "Santi Quattro Coronati",
+   "category": "Architecture",
+   "area": "Celio",
+   "address": "Via dei Santi Quattro 20, 00184",
+   "lat": 41.88825,
+   "lng": 12.4981,
+   "note": "A fortified convent with a tiny Cosmatesque cloister. Ring the bell for the Chapel of San Silvestro and its thirteenth-century frescoes. The nuns keep strict hours.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Santi%20Quattro%20Coronati%2C%20Via%20dei%20Santi%20Quattro%2020%2C%2000184%2C%20Rome",
+   "photo": {
+    "file": "Basilica_dei_Santi_Quattro_Coronati_-_esterno.jpg",
+    "by": "PubblicUsername",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Basilica_dei_Santi_Quattro_Coronati_-_esterno.jpg"
+   }
+  },
+  {
+   "id": "roseto-comunale",
+   "name": "Roseto Comunale",
+   "category": "Garden",
+   "area": "Aventino",
+   "address": "Via di Valle Murcia 6, 00153",
+   "lat": 41.88481,
+   "lng": 12.48339,
+   "note": "Rome's rose garden on the Aventine slope, laid out as a menorah where the Jewish cemetery once was. Open only in late spring; over a thousand varieties.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Roseto%20Comunale%2C%20Via%20di%20Valle%20Murcia%206%2C%2000153%2C%20Rome",
+   "photo": {
+    "file": "Roseto_comunale_(Rome)-_Rosa_cultivars_01.jpg",
+    "by": "Nicholas Gemini",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Roseto_comunale_%28Rome%29-_Rosa_cultivars_01.jpg"
+   }
+  },
+  {
+   "id": "orto-botanico-roma",
+   "name": "Orto Botanico di Roma",
+   "category": "Garden",
+   "area": "Trastevere",
+   "address": "Largo Cristina di Svezia 23a, 00165",
+   "lat": 41.89143,
+   "lng": 12.46353,
+   "note": "The old Corsini gardens climbing the Janiculum, with a Japanese garden and bamboo grove. Palms, cool shade and a view over the roofs.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Orto%20Botanico%20di%20Roma%2C%20Largo%20Cristina%20di%20Svezia%2023a%2C%2000165%2C%20Rome",
+   "photo": {
+    "file": "Orto_botanico_-_fontana_dei_tritoni_2715.JPG",
+    "by": "Lalupa",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Orto_botanico_-_fontana_dei_tritoni_2715.JPG"
+   }
+  },
+  {
+   "id": "parco-acquedotti",
+   "name": "Parco degli Acquedotti",
+   "category": "Garden",
+   "area": "Appio Claudio",
+   "address": "Via Lemonia, 00174",
+   "lat": 41.84484,
+   "lng": 12.56237,
+   "note": "Roman aqueducts marching across open grass, a metro ride from the centre. Locals jog, sheep graze. Come for the late light through the arches.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Parco%20degli%20Acquedotti%2C%20Via%20Lemonia%2C%2000174%2C%20Rome",
+   "photo": {
+    "file": "Parco_degli_Acquedotti_Roma.jpg",
+    "by": "Maurizio Moro5153",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Parco_degli_Acquedotti_Roma.jpg"
+   }
+  },
+  {
+   "id": "villa-torlonia",
+   "name": "Villa Torlonia",
+   "category": "Garden",
+   "area": "Nomentano",
+   "address": "Via Nomentana 70, 00161",
+   "lat": 41.91364,
+   "lng": 12.51162,
+   "note": "A park of follies, Mussolini's bunker and the Casina delle Civette, a fairy-tale house of Art Nouveau stained glass. Owls on every window.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Villa%20Torlonia%2C%20Via%20Nomentana%2070%2C%2000161%2C%20Rome",
+   "photo": {
+    "file": "Villa_Torlonia_01304.JPG",
+    "by": "Lalupa",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Villa_Torlonia_01304.JPG"
+   }
+  },
+  {
+   "id": "jubilee-church",
+   "name": "Jubilee Church",
+   "category": "Architecture",
+   "area": "Tor Tre Teste",
+   "address": "Via Francesco Tovaglieri, 00155",
+   "lat": 41.8824,
+   "lng": 12.58546,
+   "note": "Richard Meier's church of three white concrete sails in a housing estate on the edge of Rome. Light does all the work. A fine contrast to the Baroque.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Jubilee%20Church%2C%20Via%20Francesco%20Tovaglieri%2C%2000155%2C%20Rome",
+   "photo": {
+    "file": "Chiesa_Dio_Padre_Misericordioso.jpg",
+    "by": "MariaGiovannaSenatore",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chiesa_Dio_Padre_Misericordioso.jpg"
+   }
+  },
+  {
+   "id": "biblioteca-vallicelliana",
+   "name": "Biblioteca Vallicelliana",
+   "category": "Books",
+   "area": "Chiesa Nuova",
+   "address": "Piazza della Chiesa Nuova 18, 00186",
+   "lat": 41.89831,
+   "lng": 12.46872,
+   "note": "Borromini's reading hall for the Oratorians, walnut shelves on two levels under a painted ceiling. Still a working library; ask at the desk to look in.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Biblioteca%20Vallicelliana%2C%20Piazza%20della%20Chiesa%20Nuova%2018%2C%2000186%2C%20Rome",
+   "photo": {
+    "file": "Oratorio_di_San_Filippo_Neri,_Roma.jpg",
+    "by": "Matthias A. Peterseim",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Oratorio_di_San_Filippo_Neri%2C_Roma.jpg"
+   }
+  },
+  {
+   "id": "da-cesare-casaletto",
+   "name": "Da Cesare al Casaletto",
+   "category": "Food",
+   "area": "Monteverde",
+   "address": "Via del Casaletto 45, 00151",
+   "lat": 41.87685,
+   "lng": 12.44077,
+   "note": "At the end of the 8 tram line, the trattoria Roman cooks talk about. Fried gnocchi, perfect carbonara, a long wine list. Book a table in the garden.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Da%20Cesare%20al%20Casaletto%2C%20Via%20del%20Casaletto%2045%2C%2000151%2C%20Rome"
+  },
+  {
+   "id": "da-remo",
+   "name": "Da Remo",
+   "category": "Food",
+   "area": "Testaccio",
+   "address": "Piazza di Santa Maria Liberatrice 44, 00153",
+   "lat": 41.88093,
+   "lng": 12.47535,
+   "note": "Paper-thin Roman pizza from a wood oven, a queue on the pavement, paper menus. Loud, fast, cheap and exactly right. Evenings only.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Da%20Remo%2C%20Piazza%20di%20Santa%20Maria%20Liberatrice%2044%2C%2000153%2C%20Rome"
+  },
+  {
+   "id": "pasticceria-regoli",
+   "name": "Pasticceria Regoli",
+   "category": "Café",
+   "area": "Esquilino",
+   "address": "Via dello Statuto 60, 00185",
+   "lat": 41.89486,
+   "lng": 12.5009,
+   "note": "A family pastry shop since 1916, famous for maritozzi with whipped cream. Stand at the café round the corner and eat one hot. Get there early.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Pasticceria%20Regoli%2C%20Via%20dello%20Statuto%2060%2C%2000185%2C%20Rome"
+  },
+  {
+   "id": "il-goccetto",
+   "name": "Il Goccetto",
+   "category": "Bar",
+   "area": "Centro Storico",
+   "address": "Via dei Banchi Vecchi 14, 00186",
+   "lat": 41.8978,
+   "lng": 12.46734,
+   "note": "A tiny wine bar with bottles to the ceiling and a painted wooden one. Hundreds of labels, salumi and cheese. Rome's aperitivo before it became a buffet.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Il%20Goccetto%2C%20Via%20dei%20Banchi%20Vecchi%2014%2C%2000186%2C%20Rome"
+  },
+  {
+   "id": "freni-e-frizioni",
+   "name": "Freni e Frizioni",
+   "category": "Bar",
+   "area": "Trastevere",
+   "address": "Via del Politeama 4, 00153",
+   "lat": 41.89128,
+   "lng": 12.47067,
+   "note": "A former mechanic's garage turned cocktail bar; the name means brakes and clutches. The crowd spills onto the piazza. Trastevere at its liveliest.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Freni%20e%20Frizioni%2C%20Via%20del%20Politeama%204%2C%2000153%2C%20Rome"
+  },
+  {
+   "id": "santa-sabina",
+   "name": "Basilica di Santa Sabina",
+   "category": "Architecture",
+   "area": "Aventino",
+   "address": "Piazza Pietro d'Illiria 1, 00153",
+   "lat": 41.88452,
+   "lng": 12.47975,
+   "note": "A fifth-century basilica of pale columns and selenite windows, almost unchanged. The carved cypress doors hold one of the oldest Crucifixion scenes. The orange garden is next door.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Basilica%20di%20Santa%20Sabina%2C%20Piazza%20Pietro%20d%27Illiria%201%2C%2000153%2C%20Rome",
+   "photo": {
+    "file": "Santa_Sabina_Doors.jpg",
+    "by": "NateBergin",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_Sabina_Doors.jpg"
+   }
+  },
+  {
+   "id": "antica-erboristeria-romana",
+   "name": "Antica Erboristeria Romana",
+   "category": "Shop",
+   "area": "Largo Argentina",
+   "address": "Via di Torre Argentina 15, 00186",
+   "lat": 41.89669,
+   "lng": 12.47641,
+   "note": "An apothecary's shop since 1752, walnut drawers labelled in Latin. Herbs, teas and liquorice by weight. The smell alone is worth the stop.",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Antica%20Erboristeria%20Romana%2C%20Via%20di%20Torre%20Argentina%2015%2C%2000186%2C%20Rome"
   }
  ],
  "version": "talisman-0.4",
